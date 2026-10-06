@@ -16,6 +16,6 @@ The live LAN health endpoint returned `ok`. The first-time setup page and SVG as
 
 Eight backend tests, desktop/mobile browser workflows, an actual local container-replacement persistence check and a backup/restore round trip passed. All test notes and submissions were confined to a separate QA volume; they were not imported into the home-server portal. The application package retains only approved published teaching materials and course snapshots.
 
-No router forwarding, public internet endpoint, automatic backup schedule, external AI service or grading integration was configured. Download backups from Student records and retain them on another device. Course-state and assessment-ledger revisions remain unchanged.
+No router forwarding, public internet endpoint, external AI service or grading integration was configured. Private GitHub backups are now enabled hourly at seven minutes past each hour in the legion user crontab. Source and study data have separate private repositories. See `backup/README.md` for coverage, status checks, Mac file sync and tested recovery instructions. Course-state and assessment-ledger revisions remain unchanged.
 
 For future sessions: use the existing deployment and volume. Rebuild with `docker compose up -d --build`; preserve `.env` and `agentic-university-data`. Do not recreate the project from scratch or remove the volume to update the UI.

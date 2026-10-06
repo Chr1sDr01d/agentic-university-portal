@@ -17,7 +17,7 @@ Server state lives at `/home/legion/university-backups/`. Read `status.json` for
 
 Use the line in `university-backup.crontab` in the existing `legion` user crontab; it runs seven minutes past each hour in the server timezone. No administrator password or persistent desktop login is needed.
 
-The hourly schedule will only be enabled after a successful initial push to both verified private repositories. At most approximately one hour of newly saved portal work is outside GitHub between successful runs. A network or GitHub failure increases that gap. Check status after outages; no email or push notifications are configured.
+The hourly schedule was enabled on 6 October 2026 after successful pushes to both verified private repositories and a restore test from fresh GitHub clones. At most approximately one hour of newly saved portal work is outside GitHub between successful runs. A network or GitHub failure increases that gap. Check status after outages; no email or push notifications are configured.
 
 ## Local files on the Mac
 
