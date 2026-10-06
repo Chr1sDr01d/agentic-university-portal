@@ -1,0 +1,2499 @@
+{
+  "id": "AI-MSC-SELF-DIRECTED",
+  "version": "1.0.0",
+  "title": "AI MSc Virtual Faculty",
+  "accredited": false,
+  "scope": "General Artificial Intelligence",
+  "duration_years": 2,
+  "teaching_weeks": 48,
+  "weekly_hours_target": [
+    6,
+    8
+  ],
+  "semesters": [
+    {
+      "number": 1,
+      "title": "Foundations & Programming for Artificial Intelligence",
+      "weeks": [
+        "S1-W01",
+        "S1-W02",
+        "S1-W03",
+        "S1-W04",
+        "S1-W05",
+        "S1-W06",
+        "S1-W07",
+        "S1-W08",
+        "S1-W09",
+        "S1-W10",
+        "S1-W11",
+        "S1-W12"
+      ],
+      "project": "Classical Intelligent System",
+      "project_scope": "Compare search, reasoning, optimisation or uncertainty approaches; 2,500\u20133,500-word report plus experiments."
+    },
+    {
+      "number": 2,
+      "title": "Machine Learning, Data Analytics & Decision Making",
+      "weeks": [
+        "S2-W01",
+        "S2-W02",
+        "S2-W03",
+        "S2-W04",
+        "S2-W05",
+        "S2-W06",
+        "S2-W07",
+        "S2-W08",
+        "S2-W09",
+        "S2-W10",
+        "S2-W11",
+        "S2-W12"
+      ],
+      "project": "End-to-End ML Investigation",
+      "project_scope": "Full data-to-decision investigation; 3,500\u20134,500-word report plus reproducible artifacts."
+    },
+    {
+      "number": 3,
+      "title": "AI Engineering, Agents, Governance & Explainability",
+      "weeks": [
+        "S3-W01",
+        "S3-W02",
+        "S3-W03",
+        "S3-W04",
+        "S3-W05",
+        "S3-W06",
+        "S3-W07",
+        "S3-W08",
+        "S3-W09",
+        "S3-W10",
+        "S3-W11",
+        "S3-W12"
+      ],
+      "project": "Production AI System",
+      "project_scope": "Production system with explanation, monitoring, governance, architecture and evaluation; report target 3,500\u20134,500 words is local default."
+    },
+    {
+      "number": 4,
+      "title": "Deep Learning, Modern AI & Research",
+      "weeks": [
+        "S4-W01",
+        "S4-W02",
+        "S4-W03",
+        "S4-W04",
+        "S4-W05",
+        "S4-W06",
+        "S4-W07",
+        "S4-W08",
+        "S4-W09",
+        "S4-W10",
+        "S4-W11",
+        "S4-W12"
+      ],
+      "project": "Controlled Modern-AI Investigation",
+      "project_scope": "Modern-AI controlled study with baseline, ablation and resource/quality analysis; 3,500\u20134,500 words. Local default, distinct from practicum."
+    }
+  ],
+  "practicum": {
+    "id": "RP",
+    "title": "Independent General-AI Research Practicum",
+    "starts_after": "S4-W12",
+    "preparation": "Literature, reproducibility and critical analysis run throughout the taught course. Choose a specialisation after broad study.",
+    "duration_local_default": "12\u201316 flexible weeks; plan 100\u2013160 hours, adjust scope after proposal review",
+    "entry_requirements": [
+      "All four semesters passed",
+      "Approved testable question and feasible data/compute plan",
+      "Data provenance, ethics and budget review complete"
+    ],
+    "milestones": [
+      {
+        "id": "RP-M1",
+        "name": "Scoping and literature",
+        "weeks": "1\u20132",
+        "evidence": "Search log, literature matrix, synthesis of disagreements and gap",
+        "gate": "Supervisor judges question testable and distinct from merely building an app"
+      },
+      {
+        "id": "RP-M2",
+        "name": "Proposal and preregistered plan",
+        "weeks": "3\u20134",
+        "evidence": "Hypotheses, baselines, splits, metrics, analysis plan, resource and ethics plan",
+        "gate": "Director freezes brief and rubric before assessed research execution"
+      },
+      {
+        "id": "RP-M3",
+        "name": "Pilot and feasibility",
+        "weeks": "5\u20136",
+        "evidence": "Minimal reproducible baseline and pilot uncertainty",
+        "gate": "Amendments logged before confirmatory experiments; no retrospective hypotheses"
+      },
+      {
+        "id": "RP-M4",
+        "name": "Experiments",
+        "weeks": "7\u201310",
+        "evidence": "Versioned code/data, seeds, raw outputs, failures and ablations",
+        "gate": "Sealed evaluation set and no selective reporting"
+      },
+      {
+        "id": "RP-M5",
+        "name": "Analysis and report",
+        "weeks": "11\u201314",
+        "evidence": "8,000\u201312,000 word paper excluding references/appendices; repository; experiment suite",
+        "gate": "Claim-to-evidence audit and reproducibility review"
+      },
+      {
+        "id": "RP-M6",
+        "name": "Viva and corrections",
+        "weeks": "15\u201316",
+        "evidence": "Recorded question/answer transcript and correction log",
+        "gate": "Independent examiner assesses frozen submission"
+      }
+    ],
+    "example_questions": [
+      "How does retrieval strategy affect factual accuracy under a fixed corpus and query budget?",
+      "Does transfer learning improve small-data image classification over a controlled baseline?",
+      "How stable are local explanations under plausible data perturbations?",
+      "How does quantisation affect quality and measured inference resources across tasks?"
+    ],
+    "components": {
+      "research_report_and_artifacts": 85,
+      "viva": 15
+    },
+    "rubric_path": "rubrics/research-report.json",
+    "viva_rubric_path": "rubrics/viva.json",
+    "minimum_each_component": 40,
+    "specialisation_policy": "Cybersecurity is optional; it never replaces the general-AI core."
+  },
+  "module_mapping": [
+    {
+      "id": "NCI-PAI",
+      "title": "Principles of Artificial Intelligence",
+      "global_weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        44,
+        45
+      ]
+    },
+    {
+      "id": "NCI-PGAI",
+      "title": "Programming for Artificial Intelligence Generative AI",
+      "global_weeks": [
+        10,
+        11,
+        12,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ]
+    },
+    {
+      "id": "NCI-DGES",
+      "title": "Data Governance, Ethics and Sustainability",
+      "global_weeks": [
+        30,
+        31,
+        32,
+        47
+      ]
+    },
+    {
+      "id": "NCI-EEAI",
+      "title": "Engineering and Evaluating Artificial Intelligence Systems",
+      "global_weeks": [
+        25,
+        26,
+        27,
+        28,
+        36,
+        48
+      ]
+    },
+    {
+      "id": "NCI-IAPA",
+      "title": "Intelligent Agents and Process Automation",
+      "global_weeks": [
+        2,
+        33,
+        34,
+        35,
+        44,
+        45
+      ]
+    },
+    {
+      "id": "NCI-DA",
+      "title": "Decision Analytics",
+      "global_weeks": [
+        7,
+        14,
+        20,
+        24
+      ]
+    },
+    {
+      "id": "NCI-ML",
+      "title": "Machine Learning",
+      "global_weeks": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "id": "NCI-XEAI",
+      "title": "Explainable and Emerging AI Technologies",
+      "global_weeks": [
+        29,
+        40,
+        41,
+        42,
+        43,
+        46
+      ]
+    }
+  ],
+  "semester_weights": {
+    "weekly_portfolios": 20,
+    "project": 40,
+    "exam": 30,
+    "defence": 10
+  },
+  "overall_weights_local_default": {
+    "semester_1": 15,
+    "semester_2": 15,
+    "semester_3": 15,
+    "semester_4": 15,
+    "practicum": 40
+  },
+  "pass_mark": 40,
+  "source_note": "Week sequence and semester weights agreed in Design AI Curriculum. Overall weights and operational policies are local defaults, not NCI regulations.",
+  "weeks": [
+    {
+      "id": "S1-W01",
+      "global_week": 1,
+      "semester": 1,
+      "week_in_semester": 1,
+      "title": "What Is Artificial Intelligence?",
+      "agreed_syllabus": "**Theory:** definitions of AI; rationality; weak vs strong AI; symbolic vs statistical AI; discriminative vs generative AI; history of AI; AI winters; modern AI; narrow AI vs AGI; Turing Test and its limitations.\n\n**Lab:** investigate 15 systems\u2014recommendation engine, thermostat, LLM, search engine, calculator, autonomous vehicle, etc.\u2014and argue whether each qualifies as AI.\n\n**Worksheet:** distinguish intelligence, automation, algorithms, ML and AI.\n\n**Deliverable:** 1,000-word critical piece: **\"What should we reasonably call Artificial Intelligence?\"**",
+      "prerequisite_weeks": [],
+      "learning_outcomes": [
+        {
+          "id": "S1-W01-LO1",
+          "text": "Defend an operational definition of AI"
+        },
+        {
+          "id": "S1-W01-LO2",
+          "text": "Distinguish symbolic, statistical, discriminative and generative systems"
+        }
+      ],
+      "maths_focus": "sets and classification boundaries",
+      "reading_route": "AIMA",
+      "lab": "investigate 15 systems\u2014recommendation engine, thermostat, LLM, search engine, calculator, autonomous vehicle, etc.\u2014and argue whether each qualifies as AI.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S1-W01 outcomes.",
+      "msc_challenge": "Which definition changes your classification of a thermostat?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S1-W01-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Keep a source and uncertainty log",
+      "refresh_required": false,
+      "optional_stretch": "Which definition changes your classification of a thermostat? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S1-W02",
+      "global_week": 2,
+      "semester": 1,
+      "week_in_semester": 2,
+      "title": "Intelligent Agents",
+      "agreed_syllabus": "**Theory:** agents and environments; rational agents; sensors/actions; PEAS; utility; observability; deterministic/stochastic environments; episodic/sequential environments.\n\n**Lab:** specify several agents using PEAS\u2014for example robot vacuum, autonomous taxi and medical diagnostic assistant.\n\n**Build:** simple goal-based agent operating in a simulated environment.\n\n**MSc question:** Can an agent behave rationally without being intelligent?",
+      "prerequisite_weeks": [
+        "S1-W01"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S1-W02-LO1",
+          "text": "Specify PEAS for three environments"
+        },
+        {
+          "id": "S1-W02-LO2",
+          "text": "Implement and justify a goal-based agent"
+        }
+      ],
+      "maths_focus": "utility and expected outcomes",
+      "reading_route": "AIMA",
+      "lab": "specify several agents using PEAS\u2014for example robot vacuum, autonomous taxi and medical diagnostic assistant.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S1-W02 outcomes.",
+      "msc_challenge": "Can rational action be unintelligent?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S1-W02-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Keep a source and uncertainty log",
+      "refresh_required": false,
+      "optional_stretch": "Can rational action be unintelligent? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S1-W03",
+      "global_week": 3,
+      "semester": 1,
+      "week_in_semester": 3,
+      "title": "State Spaces & Uninformed Search",
+      "agreed_syllabus": "**Theory:** state representation; search trees/graphs; BFS; DFS; uniform-cost search; completeness; optimality; computational complexity.\n\n**Lab:** implement BFS, DFS and UCS.\n\nUse maze/pathfinding and puzzle problems.\n\n**Worksheet:** manually trace search trees.\n\n**Assessment:** experimentally compare time and memory complexity.",
+      "prerequisite_weeks": [
+        "S1-W02"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S1-W03-LO1",
+          "text": "Trace BFS, DFS and UCS"
+        },
+        {
+          "id": "S1-W03-LO2",
+          "text": "Compare completeness, optimality, time and memory"
+        }
+      ],
+      "maths_focus": "Big-O and branching factor",
+      "reading_route": "AIMA",
+      "lab": "implement BFS, DFS and UCS.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S1-W03 outcomes.",
+      "msc_challenge": "When is BFS optimal, and why can DFS fail?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S1-W03-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Keep a source and uncertainty log",
+      "refresh_required": false,
+      "optional_stretch": "When is BFS optimal, and why can DFS fail? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S1-W04",
+      "global_week": 4,
+      "semester": 1,
+      "week_in_semester": 4,
+      "title": "Heuristic Search & A*",
+      "agreed_syllabus": "**Theory:** heuristics; greedy best-first search; A*; admissibility; consistency; optimality.\n\n**Lab:** implement A* rather than using a library.\n\n**Experiment:** route finding with different heuristics.\n\n**Deliverable:** explain experimentally why one heuristic dominates another.",
+      "prerequisite_weeks": [
+        "S1-W03"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S1-W04-LO1",
+          "text": "Prove or refute heuristic admissibility"
+        },
+        {
+          "id": "S1-W04-LO2",
+          "text": "Implement and benchmark A* against UCS"
+        }
+      ],
+      "maths_focus": "inequalities and path cost",
+      "reading_route": "AIMA",
+      "lab": "implement A* rather than using a library.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S1-W04 outcomes.",
+      "msc_challenge": "Does a faster run establish heuristic dominance?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S1-W04-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Keep a source and uncertainty log",
+      "refresh_required": false,
+      "optional_stretch": "Does a faster run establish heuristic dominance? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S1-W05",
+      "global_week": 5,
+      "semester": 1,
+      "week_in_semester": 5,
+      "title": "Constraint Satisfaction & Optimisation",
+      "agreed_syllabus": "**Theory:** CSPs; variables/domains/constraints; backtracking; constraint propagation; local search; optimisation.\n\n**Lab:** solve a university timetabling or scheduling problem.\n\n**Stretch:** genetic algorithms / evolutionary optimisation.",
+      "prerequisite_weeks": [
+        "S1-W03"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S1-W05-LO1",
+          "text": "Formalise a scheduling CSP"
+        },
+        {
+          "id": "S1-W05-LO2",
+          "text": "Compare backtracking with propagation or local search"
+        }
+      ],
+      "maths_focus": "constraints and objective functions",
+      "reading_route": "AIMA",
+      "lab": "solve a university timetabling or scheduling problem.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S1-W05 outcomes.",
+      "msc_challenge": "How do feasibility and optimality differ?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S1-W05-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Keep a source and uncertainty log",
+      "refresh_required": false,
+      "optional_stretch": "How do feasibility and optimality differ? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S1-W06",
+      "global_week": 6,
+      "semester": 1,
+      "week_in_semester": 6,
+      "title": "Knowledge Representation & Logic",
+      "agreed_syllabus": "**Theory:** propositional logic; predicates; first-order logic; inference; knowledge bases; ontologies; rules.\n\n**Lab:** construct a small rule-based reasoning engine.\n\n**Worksheet:** convert natural-language statements into formal logic and derive conclusions.",
+      "prerequisite_weeks": [
+        "S1-W01"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S1-W06-LO1",
+          "text": "Translate quantified statements into logic"
+        },
+        {
+          "id": "S1-W06-LO2",
+          "text": "Derive conclusions and identify an invalid inference"
+        }
+      ],
+      "maths_focus": "propositional and predicate logic",
+      "reading_route": "AIMA",
+      "lab": "construct a small rule-based reasoning engine.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S1-W06 outcomes.",
+      "msc_challenge": "What cannot your rule engine infer under incomplete knowledge?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S1-W06-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Keep a source and uncertainty log",
+      "refresh_required": false,
+      "optional_stretch": "What cannot your rule engine infer under incomplete knowledge? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S1-W07",
+      "global_week": 7,
+      "semester": 1,
+      "week_in_semester": 7,
+      "title": "Probability & Bayesian Reasoning",
+      "agreed_syllabus": "**Theory:** probability; conditional probability; independence; Bayes' theorem; priors/posteriors; uncertainty in AI.\n\n**Maths:** calculate Bayesian problems manually before touching Python.\n\n**Lab:** implement a probabilistic classifier.\n\n**MSc question:** Why is uncertainty fundamentally different from ignorance?",
+      "prerequisite_weeks": [
+        "S1-W01"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S1-W07-LO1",
+          "text": "Compute posterior probabilities by hand"
+        },
+        {
+          "id": "S1-W07-LO2",
+          "text": "Implement and assess a probabilistic classifier"
+        }
+      ],
+      "maths_focus": "conditional probability, independence, expectation",
+      "reading_route": "MML",
+      "lab": "implement a probabilistic classifier.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S1-W07 outcomes.",
+      "msc_challenge": "How does a rare prior change a seemingly reliable test?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S1-W07-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Keep a source and uncertainty log",
+      "refresh_required": false,
+      "optional_stretch": "How does a rare prior change a seemingly reliable test? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S1-W08",
+      "global_week": 8,
+      "semester": 1,
+      "week_in_semester": 8,
+      "title": "Linear Algebra for AI",
+      "agreed_syllabus": "Vectors, matrices, tensors, matrix multiplication, dot products, norms, vector spaces, cosine similarity, eigenvectors/eigenvalues conceptually.\n\n**Lab:** build semantic/vector similarity operations using NumPy.\n\nNo vector database yet\u2014we need to understand what it is doing.",
+      "prerequisite_weeks": [
+        "S1-W01"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S1-W08-LO1",
+          "text": "Compute vector similarities and matrix products"
+        },
+        {
+          "id": "S1-W08-LO2",
+          "text": "Explain eigenvectors geometrically"
+        }
+      ],
+      "maths_focus": "vectors, norms, eigenspaces",
+      "reading_route": "MML",
+      "lab": "build semantic/vector similarity operations using NumPy.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S1-W08 outcomes.",
+      "msc_challenge": "When is cosine similarity misleading?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S1-W08-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Keep a source and uncertainty log",
+      "refresh_required": false,
+      "optional_stretch": "When is cosine similarity misleading? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S1-W09",
+      "global_week": 9,
+      "semester": 1,
+      "week_in_semester": 9,
+      "title": "Calculus & Optimisation for Learning",
+      "agreed_syllabus": "Functions; derivatives; partial derivatives; gradients; chain rule; loss surfaces; gradient descent; learning rate.\n\n**Lab:** implement gradient descent from scratch.\n\nYou'll visualise an optimisation landscape and watch the algorithm converge.",
+      "prerequisite_weeks": [
+        "S1-W08"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S1-W09-LO1",
+          "text": "Derive a gradient using the chain rule"
+        },
+        {
+          "id": "S1-W09-LO2",
+          "text": "Diagnose convergence across learning rates"
+        }
+      ],
+      "maths_focus": "derivatives, partial derivatives, chain rule",
+      "reading_route": "MML",
+      "lab": "implement gradient descent from scratch.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S1-W09 outcomes.",
+      "msc_challenge": "Can gradient descent guarantee the global optimum?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S1-W09-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Keep a source and uncertainty log",
+      "refresh_required": false,
+      "optional_stretch": "Can gradient descent guarantee the global optimum? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S1-W10",
+      "global_week": 10,
+      "semester": 1,
+      "week_in_semester": 10,
+      "title": "Scientific Python for AI",
+      "agreed_syllabus": "NumPy; Pandas; Matplotlib; scikit-learn; Jupyter; datasets; reproducible experiments; data preprocessing.\n\nSince you already have substantial programming experience, we won't waste time on `for` loops and variables.\n\n**Lab:** complete exploratory data analysis of a real dataset.",
+      "prerequisite_weeks": [
+        "S1-W07",
+        "S1-W08"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S1-W10-LO1",
+          "text": "Build reproducible EDA"
+        },
+        {
+          "id": "S1-W10-LO2",
+          "text": "Identify data quality and leakage risks"
+        }
+      ],
+      "maths_focus": "descriptive statistics and sampling",
+      "reading_route": "PYDATA",
+      "lab": "complete exploratory data analysis of a real dataset.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S1-W10 outcomes.",
+      "msc_challenge": "What cannot a correlation plot establish?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S1-W10-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Keep a source and uncertainty log",
+      "refresh_required": false,
+      "optional_stretch": "What cannot a correlation plot establish? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S1-W11",
+      "global_week": 11,
+      "semester": 1,
+      "week_in_semester": 11,
+      "title": "Neural Networks from First Principles",
+      "agreed_syllabus": "Perceptrons; weights; bias; activation functions; layers; forward propagation; loss; gradient descent; backpropagation conceptually.\n\n**Lab:** implement a small neural network largely from NumPy.\n\nNo PyTorch hiding the fundamentals yet.",
+      "prerequisite_weeks": [
+        "S1-W07",
+        "S1-W08",
+        "S1-W09"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S1-W11-LO1",
+          "text": "Compute a forward pass and explain gradients"
+        },
+        {
+          "id": "S1-W11-LO2",
+          "text": "Train a NumPy neural network"
+        }
+      ],
+      "maths_focus": "matrix calculus and loss derivatives",
+      "reading_route": "D2L",
+      "lab": "implement a small neural network largely from NumPy.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S1-W11 outcomes.",
+      "msc_challenge": "Why do nonlinear activations matter?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S1-W11-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Keep a source and uncertainty log",
+      "refresh_required": false,
+      "optional_stretch": "Why do nonlinear activations matter? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S1-W12",
+      "global_week": 12,
+      "semester": 1,
+      "week_in_semester": 12,
+      "title": "Introduction to Generative AI",
+      "agreed_syllabus": "Tokens; embeddings; language modelling; attention conceptually; transformers; foundation models; inference; prompting.\n\n**Lab:** explore tokenisation and embeddings and build a simple LLM application.\n\n**Critical exercise:** identify which parts actually constitute AI and which are conventional software engineering.",
+      "prerequisite_weeks": [
+        "S1-W11"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S1-W12-LO1",
+          "text": "Explain tokens, embeddings and language modelling"
+        },
+        {
+          "id": "S1-W12-LO2",
+          "text": "Evaluate a small LLM application systematically"
+        }
+      ],
+      "maths_focus": "conditional sequence probability",
+      "reading_route": "D2L",
+      "lab": "explore tokenisation and embeddings and build a simple LLM application.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S1-W12 outcomes.",
+      "msc_challenge": "Which application components are learned and which deterministic?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S1-W12-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Keep a source and uncertainty log",
+      "refresh_required": true,
+      "optional_stretch": "Which application components are learned and which deterministic? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S2-W01",
+      "global_week": 13,
+      "semester": 2,
+      "week_in_semester": 1,
+      "title": "The Machine Learning Problem",
+      "agreed_syllabus": "Supervised, unsupervised and semi-supervised learning; features; labels; generalisation; datasets; training/validation/test splits.\n\n**Lab:** formulate several real-world problems as ML problems.",
+      "prerequisite_weeks": [
+        "S1-W07",
+        "S1-W10"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S2-W01-LO1",
+          "text": "Formulate features, labels and prediction targets"
+        },
+        {
+          "id": "S2-W01-LO2",
+          "text": "Design defensible train/validation/test splits"
+        }
+      ],
+      "maths_focus": "sampling distributions and generalisation",
+      "reading_route": "ISLP",
+      "lab": "formulate several real-world problems as ML problems.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S2-W01 outcomes.",
+      "msc_challenge": "What makes an apparently good model fail on new data?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S2-W01-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Record a reproducible experiment and its assumptions",
+      "refresh_required": false,
+      "optional_stretch": "What makes an apparently good model fail on new data? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S2-W02",
+      "global_week": 14,
+      "semester": 2,
+      "week_in_semester": 2,
+      "title": "Data Analytics & Feature Engineering",
+      "agreed_syllabus": "Missing data; outliers; distributions; categorical variables; normalisation; standardisation; feature construction; correlations.\n\n**Lab:** deliberately messy real-world dataset.\n\n**Deliverable:** complete EDA report.",
+      "prerequisite_weeks": [
+        "S1-W10",
+        "S2-W01"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S2-W02-LO1",
+          "text": "Build leakage-safe preprocessing"
+        },
+        {
+          "id": "S2-W02-LO2",
+          "text": "Defend feature transformations with EDA evidence"
+        }
+      ],
+      "maths_focus": "distributions, missingness and correlation",
+      "reading_route": "ISLP",
+      "lab": "deliberately messy real-world dataset.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S2-W02 outcomes.",
+      "msc_challenge": "When does imputing the mean introduce bias?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S2-W02-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Record a reproducible experiment and its assumptions",
+      "refresh_required": false,
+      "optional_stretch": "When does imputing the mean introduce bias? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S2-W03",
+      "global_week": 15,
+      "semester": 2,
+      "week_in_semester": 3,
+      "title": "Linear Regression",
+      "agreed_syllabus": "Regression; least squares; loss functions; MSE; residuals; assumptions; regularisation.\n\n**Maths + lab:** implement linear regression yourself before using scikit-learn.",
+      "prerequisite_weeks": [
+        "S1-W08",
+        "S1-W09",
+        "S2-W02"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S2-W03-LO1",
+          "text": "Derive least-squares loss and gradients"
+        },
+        {
+          "id": "S2-W03-LO2",
+          "text": "Analyse residuals and regularisation"
+        }
+      ],
+      "maths_focus": "linear algebra, MSE and L2 penalties",
+      "reading_route": "ISLP",
+      "lab": "implement linear regression yourself before using scikit-learn.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S2-W03 outcomes.",
+      "msc_challenge": "Does low training MSE validate regression assumptions?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S2-W03-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Record a reproducible experiment and its assumptions",
+      "refresh_required": false,
+      "optional_stretch": "Does low training MSE validate regression assumptions? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S2-W04",
+      "global_week": 16,
+      "semester": 2,
+      "week_in_semester": 4,
+      "title": "Logistic Regression & Classification",
+      "agreed_syllabus": "Probability-based classification; sigmoid; decision boundaries; binary/multiclass classification.\n\n**Lab:** implement and evaluate a classifier.",
+      "prerequisite_weeks": [
+        "S1-W07",
+        "S1-W09",
+        "S2-W02"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S2-W04-LO1",
+          "text": "Explain logistic loss and sigmoid probabilities"
+        },
+        {
+          "id": "S2-W04-LO2",
+          "text": "Evaluate threshold-dependent decisions"
+        }
+      ],
+      "maths_focus": "log-odds and likelihood",
+      "reading_route": "ISLP",
+      "lab": "implement and evaluate a classifier.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S2-W04 outcomes.",
+      "msc_challenge": "How can a threshold encode decision costs?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S2-W04-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Record a reproducible experiment and its assumptions",
+      "refresh_required": false,
+      "optional_stretch": "How can a threshold encode decision costs? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S2-W05",
+      "global_week": 17,
+      "semester": 2,
+      "week_in_semester": 5,
+      "title": "kNN & Support Vector Machines",
+      "agreed_syllabus": "Distance metrics; nearest neighbours; hyperplanes; margins; kernels.\n\n**Lab:** visualise changing decision boundaries.\n\nThe emphasis is understanding **how the geometry changes**.",
+      "prerequisite_weeks": [
+        "S1-W08",
+        "S2-W02",
+        "S2-W04"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S2-W05-LO1",
+          "text": "Compare distance-based and margin-based classifiers"
+        },
+        {
+          "id": "S2-W05-LO2",
+          "text": "Explain scaling and kernel effects"
+        }
+      ],
+      "maths_focus": "geometry, norms and inner products",
+      "reading_route": "ISLP",
+      "lab": "visualise changing decision boundaries.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S2-W05 outcomes.",
+      "msc_challenge": "Why does feature scale matter differently across models?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S2-W05-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Record a reproducible experiment and its assumptions",
+      "refresh_required": false,
+      "optional_stretch": "Why does feature scale matter differently across models? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S2-W06",
+      "global_week": 18,
+      "semester": 2,
+      "week_in_semester": 6,
+      "title": "Decision Trees & Random Forests",
+      "agreed_syllabus": "Entropy; information gain; Gini impurity; decision trees; bagging; random forests.\n\n**Lab:** build and interpret tree-based models.",
+      "prerequisite_weeks": [
+        "S1-W07",
+        "S2-W02"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S2-W06-LO1",
+          "text": "Calculate an information-gain split"
+        },
+        {
+          "id": "S2-W06-LO2",
+          "text": "Compare a tree and random forest"
+        }
+      ],
+      "maths_focus": "entropy, Gini and bootstrap sampling",
+      "reading_route": "ISLP",
+      "lab": "build and interpret tree-based models.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S2-W06 outcomes.",
+      "msc_challenge": "Why can bagging reduce variance?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S2-W06-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Record a reproducible experiment and its assumptions",
+      "refresh_required": false,
+      "optional_stretch": "Why can bagging reduce variance? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S2-W07",
+      "global_week": 19,
+      "semester": 2,
+      "week_in_semester": 7,
+      "title": "Ensemble Learning",
+      "agreed_syllabus": "Bagging vs boosting; AdaBoost; gradient boosting; modern boosted-tree approaches; model ensembles.\n\n**Experiment:** compare multiple approaches on the same dataset.",
+      "prerequisite_weeks": [
+        "S2-W06"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S2-W07-LO1",
+          "text": "Distinguish bagging and boosting"
+        },
+        {
+          "id": "S2-W07-LO2",
+          "text": "Benchmark ensembles under a shared tuning budget"
+        }
+      ],
+      "maths_focus": "additive optimisation and bias/variance",
+      "reading_route": "ISLP",
+      "lab": "compare multiple approaches on the same dataset.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S2-W07 outcomes.",
+      "msc_challenge": "Is improvement due to the algorithm or extra tuning?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S2-W07-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Record a reproducible experiment and its assumptions",
+      "refresh_required": false,
+      "optional_stretch": "Is improvement due to the algorithm or extra tuning? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S2-W08",
+      "global_week": 20,
+      "semester": 2,
+      "week_in_semester": 8,
+      "title": "Model Evaluation",
+      "agreed_syllabus": "Confusion matrices; accuracy; precision; recall; specificity; F1; ROC; AUC; calibration.\n\n**Lab:** construct a situation where the model with the highest accuracy is demonstrably the wrong model.\n\nThis is an important week.",
+      "prerequisite_weeks": [
+        "S1-W07",
+        "S2-W01",
+        "S2-W04"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S2-W08-LO1",
+          "text": "Select metrics for imbalanced data"
+        },
+        {
+          "id": "S2-W08-LO2",
+          "text": "Evaluate ranking, calibration and thresholds separately"
+        }
+      ],
+      "maths_focus": "confusion-matrix rates and confidence intervals",
+      "reading_route": "ISLP",
+      "lab": "construct a situation where the model with the highest accuracy is demonstrably the wrong model.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S2-W08 outcomes.",
+      "msc_challenge": "Why can high accuracy conceal an unusable classifier?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S2-W08-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Record a reproducible experiment and its assumptions",
+      "refresh_required": false,
+      "optional_stretch": "Why can high accuracy conceal an unusable classifier? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S2-W09",
+      "global_week": 21,
+      "semester": 2,
+      "week_in_semester": 9,
+      "title": "Generalisation",
+      "agreed_syllabus": "Overfitting; underfitting; bias/variance; regularisation; cross-validation; hyperparameter optimisation; leakage.\n\n**Lab:** deliberately create a misleading ML experiment and then diagnose it.",
+      "prerequisite_weeks": [
+        "S2-W03",
+        "S2-W08"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S2-W09-LO1",
+          "text": "Detect leakage and overfitting"
+        },
+        {
+          "id": "S2-W09-LO2",
+          "text": "Design nested or otherwise separated model selection"
+        }
+      ],
+      "maths_focus": "cross-validation, uncertainty and regularisation",
+      "reading_route": "ISLP",
+      "lab": "deliberately create a misleading ML experiment and then diagnose it.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S2-W09 outcomes.",
+      "msc_challenge": "Why is selecting on the test set invalid?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S2-W09-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Record a reproducible experiment and its assumptions",
+      "refresh_required": false,
+      "optional_stretch": "Why is selecting on the test set invalid? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S2-W10",
+      "global_week": 22,
+      "semester": 2,
+      "week_in_semester": 10,
+      "title": "Unsupervised Learning",
+      "agreed_syllabus": "k-means; hierarchical clustering; DBSCAN; distance; cluster evaluation.\n\n**Lab:** discover structure in an unlabeled dataset.",
+      "prerequisite_weeks": [
+        "S1-W08",
+        "S2-W02"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S2-W10-LO1",
+          "text": "Compare clustering assumptions"
+        },
+        {
+          "id": "S2-W10-LO2",
+          "text": "Evaluate stability without ground-truth labels"
+        }
+      ],
+      "maths_focus": "distance, density and within-cluster variance",
+      "reading_route": "ISLP",
+      "lab": "discover structure in an unlabeled dataset.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S2-W10 outcomes.",
+      "msc_challenge": "Do clusters imply real categories?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S2-W10-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Record a reproducible experiment and its assumptions",
+      "refresh_required": false,
+      "optional_stretch": "Do clusters imply real categories? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S2-W11",
+      "global_week": 23,
+      "semester": 2,
+      "week_in_semester": 11,
+      "title": "Dimensionality Reduction & Anomaly Detection",
+      "agreed_syllabus": "PCA; high-dimensional spaces; curse of dimensionality; representation; anomaly/outlier detection.\n\n**Lab:** PCA visualisation + anomaly-detection experiment.",
+      "prerequisite_weeks": [
+        "S1-W08",
+        "S2-W10"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S2-W11-LO1",
+          "text": "Explain and compute PCA"
+        },
+        {
+          "id": "S2-W11-LO2",
+          "text": "Evaluate anomaly detection under scarce labels"
+        }
+      ],
+      "maths_focus": "covariance, eigenvectors and high-dimensional geometry",
+      "reading_route": "MML",
+      "lab": "PCA visualisation + anomaly-detection experiment.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S2-W11 outcomes.",
+      "msc_challenge": "Does variance preservation imply predictive usefulness?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S2-W11-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Record a reproducible experiment and its assumptions",
+      "refresh_required": false,
+      "optional_stretch": "Does variance preservation imply predictive usefulness? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S2-W12",
+      "global_week": 24,
+      "semester": 2,
+      "week_in_semester": 12,
+      "title": "AI-Driven Decision Making",
+      "agreed_syllabus": "Expected utility; uncertainty; decision trees; Bayesian decision theory; cost-sensitive decisions; multi-criteria decision analysis.\n\n**Lab:** construct a decision-support system where different mistakes have different consequences.",
+      "prerequisite_weeks": [
+        "S1-W07",
+        "S2-W08"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S2-W12-LO1",
+          "text": "Calculate expected utility"
+        },
+        {
+          "id": "S2-W12-LO2",
+          "text": "Justify a cost-sensitive decision policy"
+        }
+      ],
+      "maths_focus": "Bayesian risk and multi-criteria weighting",
+      "reading_route": "AIMA",
+      "lab": "construct a decision-support system where different mistakes have different consequences.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S2-W12 outcomes.",
+      "msc_challenge": "When should a less accurate model be preferred?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S2-W12-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Record a reproducible experiment and its assumptions",
+      "refresh_required": false,
+      "optional_stretch": "When should a less accurate model be preferred? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S3-W01",
+      "global_week": 25,
+      "semester": 3,
+      "week_in_semester": 1,
+      "title": "AI Systems Engineering",
+      "agreed_syllabus": "Requirements; functional/non-functional requirements; architecture; AI vs conventional components; uncertainty requirements.\n\n**Lab:** architecture an end-to-end AI product.",
+      "prerequisite_weeks": [
+        "S1-W12",
+        "S2-W12"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S3-W01-LO1",
+          "text": "Translate stakeholder needs into measurable requirements"
+        },
+        {
+          "id": "S3-W01-LO2",
+          "text": "Design an AI system architecture"
+        }
+      ],
+      "maths_focus": "uncertainty budgets and service-level metrics",
+      "reading_route": "MLSYS",
+      "lab": "architecture an end-to-end AI product.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S3-W01 outcomes.",
+      "msc_challenge": "Which requirements belong to the model versus the system?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S3-W01-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Assess evidence quality and threats to validity",
+      "refresh_required": false,
+      "optional_stretch": "Which requirements belong to the model versus the system? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S3-W02",
+      "global_week": 26,
+      "semester": 3,
+      "week_in_semester": 2,
+      "title": "Data & Inference Pipelines",
+      "agreed_syllabus": "Training pipelines; preprocessing; feature pipelines; inference; batch vs online prediction; reproducibility.\n\n**Lab:** convert an experimental model into a reproducible pipeline.",
+      "prerequisite_weeks": [
+        "S2-W02",
+        "S2-W09",
+        "S3-W01"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S3-W02-LO1",
+          "text": "Build deterministic data and inference pipelines"
+        },
+        {
+          "id": "S3-W02-LO2",
+          "text": "Test train-serving consistency"
+        }
+      ],
+      "maths_focus": "distribution shifts and data invariants",
+      "reading_route": "MLSYS",
+      "lab": "convert an experimental model into a reproducible pipeline.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S3-W02 outcomes.",
+      "msc_challenge": "How can preprocessing differences invalidate evaluation?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S3-W02-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Assess evidence quality and threats to validity",
+      "refresh_required": false,
+      "optional_stretch": "How can preprocessing differences invalidate evaluation? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S3-W03",
+      "global_week": 27,
+      "semester": 3,
+      "week_in_semester": 3,
+      "title": "Deployment & MLOps",
+      "agreed_syllabus": "Model serving; APIs; containers; versioning; experiment tracking; CI/CD for AI.\n\n**Lab:** deploy a model as a service.",
+      "prerequisite_weeks": [
+        "S3-W02"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S3-W03-LO1",
+          "text": "Serve a versioned model locally"
+        },
+        {
+          "id": "S3-W03-LO2",
+          "text": "Demonstrate repeatable build and rollback"
+        }
+      ],
+      "maths_focus": "latency percentiles and throughput",
+      "reading_route": "MLSYS",
+      "lab": "deploy a model as a service.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S3-W03 outcomes.",
+      "msc_challenge": "What evidence makes a deployment reproducible?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S3-W03-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Assess evidence quality and threats to validity",
+      "refresh_required": true,
+      "optional_stretch": "What evidence makes a deployment reproducible? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S3-W04",
+      "global_week": 28,
+      "semester": 3,
+      "week_in_semester": 4,
+      "title": "Production AI Monitoring",
+      "agreed_syllabus": "Concept drift; data drift; performance degradation; observability; feedback loops; retraining.\n\n**Lab:** simulate drift and detect degradation.",
+      "prerequisite_weeks": [
+        "S2-W08",
+        "S3-W03"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S3-W04-LO1",
+          "text": "Simulate and detect drift"
+        },
+        {
+          "id": "S3-W04-LO2",
+          "text": "Define actionable monitoring and retraining triggers"
+        }
+      ],
+      "maths_focus": "distribution distances and sequential testing",
+      "reading_route": "MLSYS",
+      "lab": "simulate drift and detect degradation.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S3-W04 outcomes.",
+      "msc_challenge": "Can input drift prove performance degradation?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S3-W04-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Assess evidence quality and threats to validity",
+      "refresh_required": false,
+      "optional_stretch": "Can input drift prove performance degradation? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S3-W05",
+      "global_week": 29,
+      "semester": 3,
+      "week_in_semester": 5,
+      "title": "Explainable AI",
+      "agreed_syllabus": "Interpretability vs explainability; global/local explanations; feature importance; SHAP; LIME; interpretable models.\n\n**Lab:** explain predictions from several model families.\n\n**Critical question:** Does an explanation actually explain?",
+      "prerequisite_weeks": [
+        "S2-W06",
+        "S2-W08"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S3-W05-LO1",
+          "text": "Contrast local and global explanations"
+        },
+        {
+          "id": "S3-W05-LO2",
+          "text": "Test explanation faithfulness and stability"
+        }
+      ],
+      "maths_focus": "conditional expectations and feature dependence",
+      "reading_route": "IML",
+      "lab": "explain predictions from several model families.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S3-W05 outcomes.",
+      "msc_challenge": "Does an explanation establish causality?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S3-W05-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Assess evidence quality and threats to validity",
+      "refresh_required": false,
+      "optional_stretch": "Does an explanation establish causality? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S3-W06",
+      "global_week": 30,
+      "semester": 3,
+      "week_in_semester": 6,
+      "title": "Responsible AI",
+      "agreed_syllabus": "Bias; fairness; representation; discrimination; fairness metrics; accountability.\n\n**Lab:** perform a fairness audit on a dataset/model.",
+      "prerequisite_weeks": [
+        "S2-W08",
+        "S3-W05"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S3-W06-LO1",
+          "text": "Measure group-wise performance and fairness"
+        },
+        {
+          "id": "S3-W06-LO2",
+          "text": "Defend trade-offs under a stated context"
+        }
+      ],
+      "maths_focus": "base rates and incompatible fairness criteria",
+      "reading_route": "FML",
+      "lab": "perform a fairness audit on a dataset/model.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S3-W06 outcomes.",
+      "msc_challenge": "Can one fairness metric certify a fair system?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S3-W06-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Assess evidence quality and threats to validity",
+      "refresh_required": false,
+      "optional_stretch": "Can one fairness metric certify a fair system? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S3-W07",
+      "global_week": 31,
+      "semester": 3,
+      "week_in_semester": 7,
+      "title": "Data Governance & Privacy",
+      "agreed_syllabus": "Data provenance; quality; lineage; consent; privacy; GDPR; data minimisation; model documentation.\n\n**Deliverable:** dataset/model documentation package.",
+      "prerequisite_weeks": [
+        "S2-W02",
+        "S3-W06"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S3-W07-LO1",
+          "text": "Trace data lineage and provenance"
+        },
+        {
+          "id": "S3-W07-LO2",
+          "text": "Produce dataset and model documentation"
+        }
+      ],
+      "maths_focus": "sampling bias and privacy/utility trade-offs",
+      "reading_route": "GOV",
+      "lab": "Design the practical investigation specified in the agreed syllabus; use the weekly lab template.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S3-W07 outcomes.",
+      "msc_challenge": "What evidence supports lawful, appropriate reuse?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S3-W07-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Assess evidence quality and threats to validity",
+      "refresh_required": true,
+      "optional_stretch": "What evidence supports lawful, appropriate reuse? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S3-W08",
+      "global_week": 32,
+      "semester": 3,
+      "week_in_semester": 8,
+      "title": "AI Governance & Regulation",
+      "agreed_syllabus": "EU AI Act; risk-based regulation; human oversight; transparency; accountability; governance frameworks.\n\n**Case study:** classify and assess several hypothetical AI systems.\n\nThis directly reflects the governance/ethics/sustainability component in NCI's published curriculum. :chatgpt-content-reference{index=\"2\"}",
+      "prerequisite_weeks": [
+        "S3-W01",
+        "S3-W06",
+        "S3-W07"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S3-W08-LO1",
+          "text": "Compare governance obligations using current primary sources"
+        },
+        {
+          "id": "S3-W08-LO2",
+          "text": "Design human oversight and accountability"
+        }
+      ],
+      "maths_focus": "risk likelihood and impact",
+      "reading_route": "GOV",
+      "lab": "Design the practical investigation specified in the agreed syllabus; use the weekly lab template.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S3-W08 outcomes.",
+      "msc_challenge": "How does intended use change the governance analysis?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S3-W08-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Assess evidence quality and threats to validity",
+      "refresh_required": true,
+      "optional_stretch": "How does intended use change the governance analysis? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S3-W09",
+      "global_week": 33,
+      "semester": 3,
+      "week_in_semester": 9,
+      "title": "Intelligent Agent Architectures",
+      "agreed_syllabus": "Reactive, model-based, goal-based, utility-based and learning agents; planning; environment interaction.\n\n**Lab:** implement an agent framework.",
+      "prerequisite_weeks": [
+        "S1-W02",
+        "S1-W04",
+        "S3-W01"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S3-W09-LO1",
+          "text": "Compare reactive and deliberative architectures"
+        },
+        {
+          "id": "S3-W09-LO2",
+          "text": "Implement an environment-action loop"
+        }
+      ],
+      "maths_focus": "state transitions and planning costs",
+      "reading_route": "AIMA",
+      "lab": "implement an agent framework.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S3-W09 outcomes.",
+      "msc_challenge": "When does maintaining state improve an agent?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S3-W09-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Assess evidence quality and threats to validity",
+      "refresh_required": false,
+      "optional_stretch": "When does maintaining state improve an agent? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S3-W10",
+      "global_week": 34,
+      "semester": 3,
+      "week_in_semester": 10,
+      "title": "Modern LLM Agents",
+      "agreed_syllabus": "Tool use; structured outputs; planning; memory; retrieval; reasoning loops; human approval.\n\n**Lab:** construct a tool-using agent.\n\nBut you'll explicitly identify which concepts descend from classical agent theory.",
+      "prerequisite_weeks": [
+        "S1-W12",
+        "S3-W03",
+        "S3-W09"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S3-W10-LO1",
+          "text": "Build a bounded tool-using agent"
+        },
+        {
+          "id": "S3-W10-LO2",
+          "text": "Evaluate failures and approval boundaries"
+        }
+      ],
+      "maths_focus": "structured uncertainty and finite-state control",
+      "reading_route": "AGENTS",
+      "lab": "construct a tool-using agent.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S3-W10 outcomes.",
+      "msc_challenge": "Which parts descend from classical agent theory?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S3-W10-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Assess evidence quality and threats to validity",
+      "refresh_required": true,
+      "optional_stretch": "Which parts descend from classical agent theory? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S3-W11",
+      "global_week": 35,
+      "semester": 3,
+      "week_in_semester": 11,
+      "title": "Multi-Agent Systems & Process Automation",
+      "agreed_syllabus": "Coordination; communication; cooperation/competition; delegation; orchestration; workflows; deterministic automation vs AI.\n\n**Lab:** construct a multi-agent workflow.",
+      "prerequisite_weeks": [
+        "S3-W09",
+        "S3-W10"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S3-W11-LO1",
+          "text": "Design communication and coordination protocols"
+        },
+        {
+          "id": "S3-W11-LO2",
+          "text": "Compare an agent workflow with deterministic automation"
+        }
+      ],
+      "maths_focus": "coordination costs and reliability composition",
+      "reading_route": "AIMA",
+      "lab": "construct a multi-agent workflow.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S3-W11 outcomes.",
+      "msc_challenge": "When are multiple agents worse than one workflow?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S3-W11-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Assess evidence quality and threats to validity",
+      "refresh_required": true,
+      "optional_stretch": "When are multiple agents worse than one workflow? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S3-W12",
+      "global_week": 36,
+      "semester": 3,
+      "week_in_semester": 12,
+      "title": "Evaluating AI Systems",
+      "agreed_syllabus": "Offline vs online evaluation; robustness; reliability; latency; cost; human evaluation; failure analysis.\n\n**Lab:** design an evaluation framework for your agent/system.",
+      "prerequisite_weeks": [
+        "S2-W08",
+        "S2-W09",
+        "S3-W04",
+        "S3-W11"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S3-W12-LO1",
+          "text": "Create a system evaluation harness"
+        },
+        {
+          "id": "S3-W12-LO2",
+          "text": "Report reliability, robustness, quality, latency and cost"
+        }
+      ],
+      "maths_focus": "sampling, uncertainty intervals and power basics",
+      "reading_route": "MLSYS",
+      "lab": "design an evaluation framework for your agent/system.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S3-W12 outcomes.",
+      "msc_challenge": "Does a benchmark predict deployment performance?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S3-W12-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Assess evidence quality and threats to validity",
+      "refresh_required": true,
+      "optional_stretch": "Does a benchmark predict deployment performance? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S4-W01",
+      "global_week": 37,
+      "semester": 4,
+      "week_in_semester": 1,
+      "title": "Deep Neural Networks",
+      "agreed_syllabus": "Backpropagation properly; activations; optimisation; SGD; Adam; regularisation; dropout; batch normalisation.\n\n**Lab:** PyTorch begins properly here.\n\nTrain a deep network and investigate training behaviour.",
+      "prerequisite_weeks": [
+        "S1-W09",
+        "S1-W11",
+        "S2-W09"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S4-W01-LO1",
+          "text": "Explain and implement backpropagation"
+        },
+        {
+          "id": "S4-W01-LO2",
+          "text": "Compare optimisers and regularisation fairly"
+        }
+      ],
+      "maths_focus": "chain rule, gradients and SGD",
+      "reading_route": "D2L",
+      "lab": "PyTorch begins properly here.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S4-W01 outcomes.",
+      "msc_challenge": "How would you isolate an optimiser effect?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S4-W01-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Maintain a practicum ideas and literature log",
+      "refresh_required": false,
+      "optional_stretch": "How would you isolate an optimiser effect? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S4-W02",
+      "global_week": 38,
+      "semester": 4,
+      "week_in_semester": 2,
+      "title": "Computer Vision",
+      "agreed_syllabus": "CNNs; convolution; kernels; pooling; image representations; transfer learning.\n\n**Lab:** image-classification system.",
+      "prerequisite_weeks": [
+        "S4-W01"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S4-W02-LO1",
+          "text": "Explain convolution and transfer learning"
+        },
+        {
+          "id": "S4-W02-LO2",
+          "text": "Evaluate an image classifier with valid splits"
+        }
+      ],
+      "maths_focus": "convolution and parameter counts",
+      "reading_route": "D2L",
+      "lab": "image-classification system.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S4-W02 outcomes.",
+      "msc_challenge": "Can near-duplicate images inflate results?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S4-W02-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Maintain a practicum ideas and literature log",
+      "refresh_required": false,
+      "optional_stretch": "Can near-duplicate images inflate results? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S4-W03",
+      "global_week": 39,
+      "semester": 4,
+      "week_in_semester": 3,
+      "title": "Sequential Data & NLP",
+      "agreed_syllabus": "Sequence modelling; RNNs; LSTMs/GRUs conceptually; language modelling; NLP pipeline.\n\n**Lab:** text classification.\n\nWe'll study these even though transformers have superseded them in many applications because understanding the progression matters.",
+      "prerequisite_weeks": [
+        "S1-W12",
+        "S4-W01"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S4-W03-LO1",
+          "text": "Compare recurrent sequence models and NLP pipelines"
+        },
+        {
+          "id": "S4-W03-LO2",
+          "text": "Evaluate text classification"
+        }
+      ],
+      "maths_focus": "sequence likelihood and vanishing gradients",
+      "reading_route": "D2L",
+      "lab": "text classification.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S4-W03 outcomes.",
+      "msc_challenge": "What sequence information does bag-of-words lose?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S4-W03-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Maintain a practicum ideas and literature log",
+      "refresh_required": false,
+      "optional_stretch": "What sequence information does bag-of-words lose? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S4-W04",
+      "global_week": 40,
+      "semester": 4,
+      "week_in_semester": 4,
+      "title": "Attention & Transformers",
+      "agreed_syllabus": "Attention in detail; query/key/value; scaled dot-product attention; multi-head attention; positional information; transformer architecture.\n\n**Lab:** implement attention yourself.\n\nThis week should leave you capable of explaining **why transformers work**, not merely saying that LLMs use them.",
+      "prerequisite_weeks": [
+        "S1-W08",
+        "S4-W01",
+        "S4-W03"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S4-W04-LO1",
+          "text": "Derive attention tensor shapes"
+        },
+        {
+          "id": "S4-W04-LO2",
+          "text": "Implement scaled dot-product attention and masking"
+        }
+      ],
+      "maths_focus": "matrix products, softmax and scaling",
+      "reading_route": "D2L",
+      "lab": "implement attention yourself.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S4-W04 outcomes.",
+      "msc_challenge": "What changes if positional information is removed?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S4-W04-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Maintain a practicum ideas and literature log",
+      "refresh_required": false,
+      "optional_stretch": "What changes if positional information is removed? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S4-W05",
+      "global_week": 41,
+      "semester": 4,
+      "week_in_semester": 5,
+      "title": "Foundation Models & Generative AI",
+      "agreed_syllabus": "Pretraining; instruction tuning; fine-tuning; preference optimisation; inference; decoding; temperature; hallucination.\n\n**Lab:** systematic experiments with model behaviour.",
+      "prerequisite_weeks": [
+        "S1-W12",
+        "S4-W04"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S4-W05-LO1",
+          "text": "Distinguish pretraining, adaptation and preference learning"
+        },
+        {
+          "id": "S4-W05-LO2",
+          "text": "Measure decoding trade-offs"
+        }
+      ],
+      "maths_focus": "cross-entropy and sampling distributions",
+      "reading_route": "FM",
+      "lab": "systematic experiments with model behaviour.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S4-W05 outcomes.",
+      "msc_challenge": "Do fluent answers imply factual reliability?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S4-W05-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Maintain a practicum ideas and literature log",
+      "refresh_required": true,
+      "optional_stretch": "Do fluent answers imply factual reliability? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S4-W06",
+      "global_week": 42,
+      "semester": 4,
+      "week_in_semester": 6,
+      "title": "Embeddings & Retrieval-Augmented Generation",
+      "agreed_syllabus": "Embeddings; semantic search; chunking; vector indexes; retrieval; reranking; grounding.\n\n**Lab:** build RAG while exposing the individual components rather than hiding everything behind a framework.",
+      "prerequisite_weeks": [
+        "S2-W08",
+        "S4-W04",
+        "S4-W05"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S4-W06-LO1",
+          "text": "Build transparent retrieval and generation stages"
+        },
+        {
+          "id": "S4-W06-LO2",
+          "text": "Separate retrieval quality from answer quality"
+        }
+      ],
+      "maths_focus": "cosine similarity and ranking metrics",
+      "reading_route": "FM",
+      "lab": "build RAG while exposing the individual components rather than hiding everything behind a framework.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S4-W06 outcomes.",
+      "msc_challenge": "Which failure is caused by retrieval rather than generation?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S4-W06-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Maintain a practicum ideas and literature log",
+      "refresh_required": true,
+      "optional_stretch": "Which failure is caused by retrieval rather than generation? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S4-W07",
+      "global_week": 43,
+      "semester": 4,
+      "week_in_semester": 7,
+      "title": "Fine-Tuning & Efficient AI",
+      "agreed_syllabus": "Transfer learning; LoRA; QLoRA; quantisation; distillation; adapters; inference optimisation.\n\n**Lab:** fine-tune or adapt a small model and compare it against the baseline.",
+      "prerequisite_weeks": [
+        "S4-W01",
+        "S4-W05"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S4-W07-LO1",
+          "text": "Compare adaptation and an unchanged baseline"
+        },
+        {
+          "id": "S4-W07-LO2",
+          "text": "Measure quality and resource trade-offs"
+        }
+      ],
+      "maths_focus": "low-rank factorisation and quantisation error",
+      "reading_route": "FM",
+      "lab": "fine-tune or adapt a small model and compare it against the baseline.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S4-W07 outcomes.",
+      "msc_challenge": "Is adaptation worth its total cost on this task?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S4-W07-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Maintain a practicum ideas and literature log",
+      "refresh_required": true,
+      "optional_stretch": "Is adaptation worth its total cost on this task? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S4-W08",
+      "global_week": 44,
+      "semester": 4,
+      "week_in_semester": 8,
+      "title": "Reinforcement Learning I",
+      "agreed_syllabus": "MDPs; state; action; reward; policy; return; value functions; Bellman equations.\n\n**Worksheet:** solve small MDPs manually.\n\n**Lab:** implement a simple RL environment.",
+      "prerequisite_weeks": [
+        "S1-W07",
+        "S2-W12"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S4-W08-LO1",
+          "text": "Specify a finite MDP"
+        },
+        {
+          "id": "S4-W08-LO2",
+          "text": "Solve Bellman equations for a small environment"
+        }
+      ],
+      "maths_focus": "discounted returns and expectations",
+      "reading_route": "RL",
+      "lab": "implement a simple RL environment.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S4-W08 outcomes.",
+      "msc_challenge": "How does reward design change optimal behaviour?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S4-W08-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Maintain a practicum ideas and literature log",
+      "refresh_required": false,
+      "optional_stretch": "How does reward design change optimal behaviour? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S4-W09",
+      "global_week": 45,
+      "semester": 4,
+      "week_in_semester": 9,
+      "title": "Reinforcement Learning II",
+      "agreed_syllabus": "Monte Carlo; temporal-difference learning; Q-learning; exploration/exploitation; epsilon-greedy; Deep Q Networks conceptually.\n\n**Lab:** train an agent to learn a policy.",
+      "prerequisite_weeks": [
+        "S4-W08"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S4-W09-LO1",
+          "text": "Implement tabular Q-learning"
+        },
+        {
+          "id": "S4-W09-LO2",
+          "text": "Compare exploration and learning across seeds"
+        }
+      ],
+      "maths_focus": "temporal-difference errors and updates",
+      "reading_route": "RL",
+      "lab": "train an agent to learn a policy.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S4-W09 outcomes.",
+      "msc_challenge": "Does a single successful trajectory prove learning?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S4-W09-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Maintain a practicum ideas and literature log",
+      "refresh_required": false,
+      "optional_stretch": "Does a single successful trajectory prove learning? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S4-W10",
+      "global_week": 46,
+      "semester": 4,
+      "week_in_semester": 10,
+      "title": "Multimodal & Emerging AI",
+      "agreed_syllabus": "Vision-language models; multimodal representations; diffusion/generative models; robotics/embodied AI; emerging architectures.\n\nBecause this is explicitly an **emerging technologies** topic, we'll update the material when you actually reach it rather than freezing it to October 2026.",
+      "prerequisite_weeks": [
+        "S4-W02",
+        "S4-W04",
+        "S4-W05"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S4-W10-LO1",
+          "text": "Compare multimodal or emerging architectures"
+        },
+        {
+          "id": "S4-W10-LO2",
+          "text": "Critique a current empirical claim"
+        }
+      ],
+      "maths_focus": "representation alignment and modality-specific loss",
+      "reading_route": "CURRENT",
+      "lab": "Design the practical investigation specified in the agreed syllabus; use the weekly lab template.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S4-W10 outcomes.",
+      "msc_challenge": "What evidence supports the claimed advance?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S4-W10-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Maintain a practicum ideas and literature log",
+      "refresh_required": true,
+      "optional_stretch": "What evidence supports the claimed advance? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S4-W11",
+      "global_week": 47,
+      "semester": 4,
+      "week_in_semester": 11,
+      "title": "Sustainable & Efficient AI",
+      "agreed_syllabus": "Compute; memory; model size; inference cost; energy consumption; local vs cloud AI; hardware; quantisation; sustainability trade-offs.\n\n**Experiment:** benchmark multiple models/configurations for quality, latency and computational requirements.",
+      "prerequisite_weeks": [
+        "S3-W12",
+        "S4-W07"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S4-W11-LO1",
+          "text": "Measure quality/latency/memory trade-offs"
+        },
+        {
+          "id": "S4-W11-LO2",
+          "text": "Distinguish measured energy from proxies"
+        }
+      ],
+      "maths_focus": "normalisation, uncertainty and amortised cost",
+      "reading_route": "MLSYS",
+      "lab": "benchmark multiple models/configurations for quality, latency and computational requirements.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S4-W11 outcomes.",
+      "msc_challenge": "When does a smaller model increase total system cost?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S4-W11-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Maintain a practicum ideas and literature log",
+      "refresh_required": true,
+      "optional_stretch": "When does a smaller model increase total system cost? Defend a counterexample or design an ablation."
+    },
+    {
+      "id": "S4-W12",
+      "global_week": 48,
+      "semester": 4,
+      "week_in_semester": 12,
+      "title": "AI Research Methodology",
+      "agreed_syllabus": "Research questions; hypotheses; literature reviews; experimental design; baselines; reproducibility; statistical analysis; ablation studies; limitations; threats to validity; peer review.\n\n**Lab:** dissect an AI research paper.\n\nThen reproduce one of its claims.",
+      "prerequisite_weeks": [
+        "S2-W09",
+        "S3-W12",
+        "S4-W11"
+      ],
+      "learning_outcomes": [
+        {
+          "id": "S4-W12-LO1",
+          "text": "Formulate a falsifiable research question"
+        },
+        {
+          "id": "S4-W12-LO2",
+          "text": "Reproduce a claim and assess threats to validity"
+        }
+      ],
+      "maths_focus": "effect sizes, confidence intervals and multiple testing",
+      "reading_route": "RESEARCH",
+      "lab": "dissect an AI research paper.",
+      "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S4-W12 outcomes.",
+      "msc_challenge": "What evidence would change your conclusion?",
+      "deliverables": [
+        "worksheet with reasoning",
+        "lab artifact or structured investigation",
+        "short evidence-based reflection",
+        "formative quiz attempt"
+      ],
+      "weekly_assessment_id": "S4-W12-PORTFOLIO",
+      "rubric_path": "rubrics/weekly-lab.json",
+      "reading_policy_path": "policies/research-sources.md",
+      "hours": {
+        "theory": 2,
+        "reading_maths": 1.5,
+        "practical": 2.5,
+        "assessment": 1
+      },
+      "research_thread": "Maintain a practicum ideas and literature log",
+      "refresh_required": false,
+      "optional_stretch": "What evidence would change your conclusion? Defend a counterexample or design an ablation."
+    }
+  ],
+  "source_policy": "references/SOURCE-REGISTER.md",
+  "grading_bands": [
+    {
+      "minimum": 70,
+      "label": "Distinction"
+    },
+    {
+      "minimum": 60,
+      "label": "Merit"
+    },
+    {
+      "minimum": 50,
+      "label": "Competent"
+    },
+    {
+      "minimum": 40,
+      "label": "Pass"
+    },
+    {
+      "minimum": 0,
+      "label": "Rework required"
+    }
+  ],
+  "assessment_lifecycle": {
+    "DRAFT": [
+      "ACTIVE_ASSESSMENT"
+    ],
+    "ACTIVE_ASSESSMENT": [
+      "SUBMITTED"
+    ],
+    "SUBMITTED": [
+      "MARKED"
+    ],
+    "MARKED": [
+      "FEEDBACK"
+    ],
+    "FEEDBACK": [
+      "RESUBMISSION",
+      "CLOSED"
+    ],
+    "RESUBMISSION": [
+      "ACTIVE_ASSESSMENT"
+    ],
+    "CLOSED": []
+  }
+}

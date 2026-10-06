@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "week": "S1-W01",
+    "title": "Week 1 student pack",
+    "filename": "01-Student Pack.md"
+  },
+  {
+    "id": "2",
+    "week": "S1-W01",
+    "title": "01 What Counts as AI Self Study Transcript",
+    "filename": "02-01-What-Counts-as-AI-Self-Study-Transcript.html"
+  },
+  {
+    "id": "3",
+    "week": "S1-W01",
+    "title": "01 What Counts as AI Self Study Transcript",
+    "filename": "03-01-What-Counts-as-AI-Self-Study-Transcript.md"
+  },
+  {
+    "id": "4",
+    "week": "S1-W01",
+    "title": "01 What Counts as AI Self Study",
+    "filename": "04-01-What-Counts-as-AI-Self-Study.pptx"
+  },
+  {
+    "id": "5",
+    "week": "S1-W01",
+    "title": "02 Agents and Rationality Self Study Transcript",
+    "filename": "05-02-Agents-and-Rationality-Self-Study-Transcript.html"
+  },
+  {
+    "id": "6",
+    "week": "S1-W01",
+    "title": "02 Agents and Rationality Self Study Transcript",
+    "filename": "06-02-Agents-and-Rationality-Self-Study-Transcript.md"
+  },
+  {
+    "id": "7",
+    "week": "S1-W01",
+    "title": "02 Agents and Rationality Self Study",
+    "filename": "07-02-Agents-and-Rationality-Self-Study.pptx"
+  },
+  {
+    "id": "8",
+    "week": "S1-W01",
+    "title": "03 Maths Foundations Self Study Transcript",
+    "filename": "08-03-Maths-Foundations-Self-Study-Transcript.html"
+  },
+  {
+    "id": "9",
+    "week": "S1-W01",
+    "title": "03 Maths Foundations Self Study Transcript",
+    "filename": "09-03-Maths-Foundations-Self-Study-Transcript.md"
+  },
+  {
+    "id": "10",
+    "week": "S1-W01",
+    "title": "03 Maths Foundations Self Study",
+    "filename": "10-03-Maths-Foundations-Self-Study.pptx"
+  },
+  {
+    "id": "11",
+    "week": "course",
+    "title": "Course Schedule.html",
+    "filename": "11-Course Schedule.html"
+  },
+  {
+    "id": "12",
+    "week": "course",
+    "title": "Course Study Plan.md",
+    "filename": "12-Course Study Plan.md"
+  },
+  {
+    "id": "13",
+    "week": "course",
+    "title": "Full Timetable.ics",
+    "filename": "13-Full Timetable.ics"
+  },
+  {
+    "id": "14",
+    "week": "course",
+    "title": "Deadlines Only.ics",
+    "filename": "14-Deadlines Only.ics"
+  },
+  {
+    "id": "15",
+    "week": "course",
+    "title": "Reading and resource guide",
+    "filename": "15-Reading and Resource Guide.md"
+  }
+]

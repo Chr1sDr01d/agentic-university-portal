@@ -1,0 +1,13 @@
+.env
+__pycache__/
+.pytest_cache/
+preview-data/
+validation/
+*.zip
+
+First Sign-In.md
+.DS_Store
+*.sqlite3*
+*.key
+*.pem
+backup-data/

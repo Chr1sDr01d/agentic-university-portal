@@ -1,0 +1,483 @@
+[
+  {
+    "id": "aima",
+    "title": "Artificial Intelligence: A Modern Approach, 4th edition",
+    "author": "Stuart Russell & Peter Norvig",
+    "kind": "Book",
+    "priority": "Core",
+    "cost": "Paid / library",
+    "semesters": [
+      1,
+      3,
+      4
+    ],
+    "weeks": [
+      "S1-W01",
+      "S1-W02",
+      "S1-W03",
+      "S1-W04",
+      "S1-W05",
+      "S1-W06",
+      "S1-W07",
+      "S3-W09",
+      "S3-W11",
+      "S4-W08",
+      "S4-W09"
+    ],
+    "url": "https://aima.cs.berkeley.edu/",
+    "why": "The main broad-AI reference for agents, search, logic and uncertainty.",
+    "use": "Buy or borrow now. Start with chapters 1–2; later use search, CSP, logic and uncertainty chapters. Check chapter numbering against your US/Global edition.",
+    "checked": "2026-10-06",
+    "access": "Author contents and edition pages checked; commercial text not accessed."
+  },
+  {
+    "id": "aifca",
+    "title": "Artificial Intelligence: Foundations of Computational Agents, 3rd edition",
+    "author": "David Poole & Alan Mackworth",
+    "kind": "Book",
+    "priority": "Alternative",
+    "cost": "Free online / paid print",
+    "semesters": [
+      1,
+      3,
+      4
+    ],
+    "weeks": [
+      "S1-W01",
+      "S1-W02",
+      "S1-W03",
+      "S1-W04",
+      "S1-W05",
+      "S1-W06",
+      "S1-W07",
+      "S3-W09",
+      "S3-W11",
+      "S4-W08",
+      "S4-W09"
+    ],
+    "url": "https://artint.info/3e/html/ArtInt3e.html",
+    "why": "A legal, openly readable alternative broad-AI text.",
+    "use": "Choose this or AIMA as the weekly spine, rather than reading both completely. Start chapter 1.",
+    "checked": "2026-10-06",
+    "access": "Official contents and full-text availability checked; book not read in full."
+  },
+  {
+    "id": "mml",
+    "title": "Mathematics for Machine Learning",
+    "author": "Marc Peter Deisenroth, A. Aldo Faisal & Cheng Soon Ong",
+    "kind": "Book",
+    "priority": "Core",
+    "cost": "Free PDF / paid print",
+    "semesters": [
+      1,
+      2,
+      4
+    ],
+    "weeks": [
+      "S1-W07",
+      "S1-W08",
+      "S1-W09",
+      "S2-W03",
+      "S2-W05",
+      "S2-W11"
+    ],
+    "url": "https://mml-book.com/",
+    "why": "The maths desk reference for linear algebra, calculus, probability and optimisation.",
+    "use": "Buy if you like annotating maths on paper. Use chapters 2, 5, 6 and 7 selectively; do calculations before code.",
+    "checked": "2026-10-06",
+    "access": "Official companion contents and free-PDF availability checked."
+  },
+  {
+    "id": "islp",
+    "title": "An Introduction to Statistical Learning with Applications in Python",
+    "author": "Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani & Jonathan Taylor",
+    "kind": "Book",
+    "priority": "Core",
+    "cost": "Free PDF / paid print",
+    "semesters": [
+      2
+    ],
+    "weeks": [],
+    "url": "https://www.statlearning.com/",
+    "why": "The Semester 2 reading spine, with Python labs.",
+    "use": "Acquire before Semester 2. Match selected regression, classification, resampling, trees, SVM and unsupervised-learning sections to each week.",
+    "checked": "2026-10-06",
+    "access": "Official 2023 Python-edition listing, chapter topics and legal PDF availability checked."
+  },
+  {
+    "id": "dmls",
+    "title": "Designing Machine Learning Systems",
+    "author": "Chip Huyen",
+    "kind": "Book",
+    "priority": "Core",
+    "cost": "Paid / library",
+    "semesters": [
+      3
+    ],
+    "weeks": [],
+    "url": "https://huyenchip.com/books/",
+    "why": "Connects model work to data, deployment, monitoring and system decisions.",
+    "use": "Buy before Semester 3. Focus on data management, deployment and monitoring; verify tool-specific instructions against current docs.",
+    "checked": "2026-10-06",
+    "access": "Author book description checked; commercial text not accessed."
+  },
+  {
+    "id": "d2l",
+    "title": "Dive into Deep Learning",
+    "author": "Aston Zhang, Zachary C. Lipton, Mu Li & Alexander J. Smola",
+    "kind": "Book",
+    "priority": "Core",
+    "cost": "Free online / paid print",
+    "semesters": [
+      1,
+      4
+    ],
+    "weeks": [
+      "S1-W11",
+      "S1-W12"
+    ],
+    "url": "https://d2l.ai/",
+    "why": "A practical deep-learning spine combining mathematics and executable examples.",
+    "use": "Use the PyTorch route in Semester 4; selected preliminaries can support Semester 1. Match library versions to each weekly lab.",
+    "checked": "2026-10-06",
+    "access": "Official site and structure checked; code not executed."
+  },
+  {
+    "id": "rl",
+    "title": "Reinforcement Learning: An Introduction, 2nd edition",
+    "author": "Richard Sutton & Andrew Barto",
+    "kind": "Book",
+    "priority": "Reference",
+    "cost": "Paid print / author open edition",
+    "semesters": [
+      4
+    ],
+    "weeks": [
+      "S4-W08",
+      "S4-W09"
+    ],
+    "url": "https://mitpress.mit.edu/9780262039246/reinforcement-learning/",
+    "why": "A dedicated reference for MDPs, value functions and temporal-difference learning.",
+    "use": "Wait until Semester 4. Focus on the tabular foundations rather than the entire book.",
+    "checked": "2026-10-06",
+    "access": "Publisher edition and open-access link checked; author website unavailable during verification."
+  },
+  {
+    "id": "llm",
+    "title": "Build a Large Language Model (From Scratch)",
+    "author": "Sebastian Raschka",
+    "kind": "Book",
+    "priority": "Optional",
+    "cost": "Paid book / free companion code and videos",
+    "semesters": [
+      4
+    ],
+    "weeks": [
+      "S4-W03",
+      "S4-W04",
+      "S4-W05",
+      "S4-W07"
+    ],
+    "url": "https://www.sebastianraschka.com/llms-from-scratch/",
+    "why": "Extra implementation depth for embeddings, attention and language modelling.",
+    "use": "A useful optional purchase before Semester 4. Use only the section matching the current lab; no full pretraining run is required.",
+    "checked": "2026-10-06",
+    "access": "Author companion hub and publisher listing checked; paid text not accessed."
+  },
+  {
+    "id": "xai",
+    "title": "Interpretable Machine Learning",
+    "author": "Christoph Molnar",
+    "kind": "Book",
+    "priority": "Reference",
+    "cost": "Free online / paid editions",
+    "semesters": [
+      3
+    ],
+    "weeks": [
+      "S3-W05",
+      "S3-W06"
+    ],
+    "url": "https://christophm.github.io/interpretable-ml-book/",
+    "why": "Method-by-method reference for interpretability and explanation limitations.",
+    "use": "Read the interpretability introduction, then the method needed for your experiment.",
+    "checked": "2026-10-06",
+    "access": "Author site and introduction checked."
+  },
+  {
+    "id": "dlbook",
+    "title": "Deep Learning",
+    "author": "Ian Goodfellow, Yoshua Bengio & Aaron Courville",
+    "kind": "Book",
+    "priority": "Reference",
+    "cost": "Free web / paid print",
+    "semesters": [
+      1,
+      4
+    ],
+    "weeks": [
+      "S1-W08",
+      "S1-W09",
+      "S1-W11"
+    ],
+    "url": "https://www.deeplearningbook.org/",
+    "why": "A more theoretical companion when the lecture leaves a mathematical gap.",
+    "use": "Use selected foundations and optimisation sections; not an additional cover-to-cover assignment.",
+    "checked": "2026-10-06",
+    "access": "Official online edition and contents checked."
+  },
+  {
+    "id": "cs50",
+    "title": "CS50’s Introduction to Artificial Intelligence with Python",
+    "author": "Harvard / Brian Yu",
+    "kind": "Video course",
+    "priority": "Recommended",
+    "cost": "Free lectures",
+    "semesters": [
+      1
+    ],
+    "weeks": [
+      "S1-W03",
+      "S1-W04",
+      "S1-W05",
+      "S1-W06",
+      "S1-W07"
+    ],
+    "url": "https://cs50.harvard.edu/ai/2024/",
+    "why": "Accessible lecture reinforcement for search, knowledge and uncertainty.",
+    "use": "Follow the official lecture/YouTube links and watch one relevant excerpt. External projects are optional, not extra course submissions.",
+    "checked": "2026-10-06",
+    "access": "Official archived course page checked; videos not watched in full."
+  },
+  {
+    "id": "cs50intro",
+    "title": "CS50x 2024 — Artificial Intelligence",
+    "author": "Harvard / David Malan",
+    "kind": "YouTube",
+    "priority": "Recommended",
+    "cost": "Free",
+    "semesters": [
+      1
+    ],
+    "weeks": [
+      "S1-W01"
+    ],
+    "url": "https://www.youtube.com/watch?v=6X58aP7yXC4",
+    "why": "An accessible orientation to AI ideas while you start Week 1.",
+    "use": "Optional Week 1 excerpt, capped at 20 minutes within reading time; your course lecture remains the main explanation.",
+    "checked": "2026-10-06",
+    "access": "Official CS50 YouTube listing checked; video not watched in full."
+  },
+  {
+    "id": "vectors",
+    "title": "Vectors, what even are they?",
+    "author": "3Blue1Brown / Grant Sanderson",
+    "kind": "Video",
+    "priority": "Recommended",
+    "cost": "Free",
+    "semesters": [
+      1
+    ],
+    "weeks": [
+      "S1-W01",
+      "S1-W08"
+    ],
+    "url": "https://www.3blue1brown.com/lessons/vectors/",
+    "why": "Visual intuition for vectors before formal operations.",
+    "use": "Use the creator’s page and linked YouTube video. Watch before the vector tutorial, then explain a vector in your own words.",
+    "checked": "2026-10-06",
+    "access": "Creator lesson text and embedded-video entry checked."
+  },
+  {
+    "id": "neuralvideo",
+    "title": "But what is a neural network?",
+    "author": "3Blue1Brown / Grant Sanderson",
+    "kind": "YouTube",
+    "priority": "Recommended",
+    "cost": "Free",
+    "semesters": [
+      1,
+      4
+    ],
+    "weeks": [
+      "S1-W11",
+      "S4-W01"
+    ],
+    "url": "https://www.youtube.com/watch?v=aircAruvnKk",
+    "why": "Visual reinforcement for weights, layers and network behaviour.",
+    "use": "Watch around the first neural-network lab; reproduce the explanation without replaying it.",
+    "checked": "2026-10-06",
+    "access": "Creator YouTube listing checked; video not watched in full."
+  },
+  {
+    "id": "strang",
+    "title": "MIT 18.06 — Linear Algebra video lectures",
+    "author": "MIT OpenCourseWare / Gilbert Strang",
+    "kind": "Video course",
+    "priority": "Reference",
+    "cost": "Free",
+    "semesters": [
+      1,
+      2
+    ],
+    "weeks": [
+      "S1-W08",
+      "S2-W11"
+    ],
+    "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/video_galleries/video-lectures/",
+    "why": "More complete lectures when matrix operations or eigenvectors need further explanation.",
+    "use": "Select the relevant lecture rather than adding a whole mathematics course.",
+    "checked": "2026-10-06",
+    "access": "Official MIT lecture index checked."
+  },
+  {
+    "id": "cs229",
+    "title": "Stanford CS229 — Machine Learning, Lecture 1 (2018)",
+    "author": "Stanford / Andrew Ng",
+    "kind": "YouTube",
+    "priority": "Stretch",
+    "cost": "Free",
+    "semesters": [
+      2
+    ],
+    "weeks": [],
+    "url": "https://www.youtube.com/watch?v=jGwO_UgTS7I",
+    "why": "A more mathematical companion to statistical learning.",
+    "use": "Optional deeper study after the core reading; follow the official course series only where relevant.",
+    "checked": "2026-10-06",
+    "access": "Stanford lecture listing checked; recording not watched in full."
+  },
+  {
+    "id": "fsdl",
+    "title": "Full Stack Deep Learning — 2022 course",
+    "author": "Full Stack Deep Learning faculty",
+    "kind": "Video course",
+    "priority": "Recommended",
+    "cost": "Free",
+    "semesters": [
+      3
+    ],
+    "weeks": [],
+    "url": "https://fullstackdeeplearning.com/course/2022/",
+    "why": "Engineering lectures on tooling, testing, data, deployment and monitoring.",
+    "use": "Use corresponding lectures for Semester 3. The 2022 tooling is historical; verify current APIs before adapting labs.",
+    "checked": "2026-10-06",
+    "access": "Official syllabus and lecture/lab descriptions checked."
+  },
+  {
+    "id": "sklearn",
+    "title": "scikit-learn User Guide",
+    "author": "scikit-learn developers",
+    "kind": "Documentation",
+    "priority": "Reference",
+    "cost": "Free",
+    "semesters": [
+      1,
+      2
+    ],
+    "weeks": [
+      "S1-W10"
+    ],
+    "url": "https://scikit-learn.org/stable/user_guide.html",
+    "why": "Primary reference for classical models, evaluation and preprocessing.",
+    "use": "Read the page for the tool you are using; record the version in each lab environment.",
+    "checked": "2026-10-06",
+    "access": "Official current guide checked."
+  },
+  {
+    "id": "pytorch",
+    "title": "PyTorch Tutorials",
+    "author": "PyTorch contributors",
+    "kind": "Documentation",
+    "priority": "Reference",
+    "cost": "Free",
+    "semesters": [
+      4
+    ],
+    "weeks": [],
+    "url": "https://docs.pytorch.org/tutorials/",
+    "why": "Primary practical reference for neural-network code.",
+    "use": "Use introductory tensors, data and model training tutorials before Semester 4 labs.",
+    "checked": "2026-10-06",
+    "access": "Official current tutorial index checked."
+  },
+  {
+    "id": "python",
+    "title": "Python Tutorial",
+    "author": "Python Software Foundation",
+    "kind": "Documentation",
+    "priority": "Reference",
+    "cost": "Free",
+    "semesters": [
+      1
+    ],
+    "weeks": [
+      "S1-W10"
+    ],
+    "url": "https://docs.python.org/3/tutorial/",
+    "why": "A reference for Python gaps without repeating basic programming unnecessarily.",
+    "use": "Use selectively for language/library questions.",
+    "checked": "2026-10-06",
+    "access": "Official current tutorial checked."
+  },
+  {
+    "id": "nist",
+    "title": "AI Risk Management Framework",
+    "author": "NIST",
+    "kind": "Primary guidance",
+    "priority": "Reference",
+    "cost": "Free",
+    "semesters": [
+      3
+    ],
+    "weeks": [
+      "S3-W06",
+      "S3-W08",
+      "S3-W12"
+    ],
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "why": "A primary governance and risk-management reference.",
+    "use": "Read the framework section assigned in the pack; distinguish voluntary frameworks from law. Refresh at teaching time.",
+    "checked": "2026-10-06",
+    "access": "Official landing page checked; no legal interpretation asserted."
+  },
+  {
+    "id": "eu",
+    "title": "AI Act — official information",
+    "author": "European Commission",
+    "kind": "Primary guidance",
+    "priority": "Reference",
+    "cost": "Free",
+    "semesters": [
+      3
+    ],
+    "weeks": [
+      "S3-W08"
+    ],
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+    "why": "A starting point for official EU AI governance sources.",
+    "use": "Follow the official legal text and current guidance when this week is taught. Dates and obligations must be rechecked then.",
+    "checked": "2026-10-06",
+    "access": "Official landing page checked; no frozen claim about future legal obligations."
+  },
+  {
+    "id": "zotero",
+    "title": "Zotero",
+    "author": "Corporation for Digital Scholarship",
+    "kind": "Tool",
+    "priority": "Recommended",
+    "cost": "Free core app",
+    "semesters": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "weeks": [],
+    "url": "https://www.zotero.org/",
+    "why": "Organise reading notes, references and the research literature.",
+    "use": "Create one course library with semester collections and a practicum collection. No paid sync plan is required for this course.",
+    "checked": "2026-10-06",
+    "access": "Official tool page checked; software not installed."
+  }
+]

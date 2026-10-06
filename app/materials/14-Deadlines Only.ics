@@ -1,0 +1,1477 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Personal AI MSc//Study Plan 2026-2028//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Deadlines Only.ics
+X-WR-TIMEZONE:Europe/Dublin
+BEGIN:VEVENT
+UID:443c36d3-7a1d-5752-b76e-5781c12b181e@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1-W01-PORTFOLIO · Portfolio target
+DESCRIPTION:Investigate 15 systems and argue which qualify as AI\; includ
+ e the canonical 1\,000-word critical piece “What should we reasonably 
+ call Artificial Intelligence?” Reconcile the existing six-system pack 
+ and publish the brief before activation.\nWorksheet + lab artifact/inves
+ tigation + reflection + assistance declaration. Complete formative quiz.
+  Brief and rubric must be issued and frozen before assessed work starts.
+ \nPlanning target: 11:30 Europe/Dublin. This is not an activated assessm
+ ent contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fcb8194e-6b8d-53e4-91be-a806195485ee@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1-W02-PORTFOLIO · Portfolio target
+DESCRIPTION:Specify several agents using PEAS and build a simple goal-bas
+ ed agent in a simulated environment.\nWorksheet + lab artifact/investiga
+ tion + reflection + assistance declaration. Complete formative quiz. Bri
+ ef and rubric must be issued and frozen before assessed work starts.\nPl
+ anning target: 11:30 Europe/Dublin. This is not an activated assessment 
+ contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3d614493-e660-5a77-8846-615be685e0ac@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1-W03-PORTFOLIO · Portfolio target
+DESCRIPTION:Implement BFS\, DFS and UCS\; trace search trees and compare 
+ time and memory experimentally.\nWorksheet + lab artifact/investigation 
+ + reflection + assistance declaration. Complete formative quiz. Brief an
+ d rubric must be issued and frozen before assessed work starts.\nPlannin
+ g target: 11:30 Europe/Dublin. This is not an activated assessment contr
+ act.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eeeab344-b690-5a2c-aea5-95f434ab55ac@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1-W04-PORTFOLIO · Portfolio target
+DESCRIPTION:Implement A* and compare route-finding heuristics\; explain o
+ bserved dominance.\nWorksheet + lab artifact/investigation + reflection 
+ + assistance declaration. Complete formative quiz. Brief and rubric must
+  be issued and frozen before assessed work starts.\nPlanning target: 11:
+ 30 Europe/Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b04e4cf-ed7b-5578-8e29-ae853ae1922e@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1-W05-PORTFOLIO · Portfolio target
+DESCRIPTION:solve a university timetabling or scheduling problem.\nWorksh
+ eet + lab artifact/investigation + reflection + assistance declaration. 
+ Complete formative quiz. Brief and rubric must be issued and frozen befo
+ re assessed work starts.\nPlanning target: 11:30 Europe/Dublin. This is 
+ not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:461a0604-3344-5a90-bf38-f09dbfbc6050@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1-W06-PORTFOLIO · Portfolio target
+DESCRIPTION:construct a small rule-based reasoning engine.\nWorksheet + l
+ ab artifact/investigation + reflection + assistance declaration. Complet
+ e formative quiz. Brief and rubric must be issued and frozen before asse
+ ssed work starts.\nPlanning target: 11:30 Europe/Dublin. This is not an 
+ activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f111e491-5c6b-5f1a-9033-c533d6a84097@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1 project · Proposal checkpoint
+DESCRIPTION:Question\, scope\, comparator\, data/compute plan\, risks and
+  intended measures. Freeze assessed project brief before substantive ass
+ essed execution. This is a formative planning checkpoint\, not an additi
+ onal graded component.\nPlanning target: 12:30 Europe/Dublin. This is no
+ t an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2e143bdc-02b4-5a66-955b-a6113d367146@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1-W07-PORTFOLIO · Portfolio target
+DESCRIPTION:implement a probabilistic classifier.\nWorksheet + lab artifa
+ ct/investigation + reflection + assistance declaration. Complete formati
+ ve quiz. Brief and rubric must be issued and frozen before assessed work
+  starts.\nPlanning target: 11:30 Europe/Dublin. This is not an activated
+  assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ee2d7145-2aac-56ed-ba39-f517fa653f7f@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1-W08-PORTFOLIO · Portfolio target
+DESCRIPTION:build semantic/vector similarity operations using NumPy.\nWor
+ ksheet + lab artifact/investigation + reflection + assistance declaratio
+ n. Complete formative quiz. Brief and rubric must be issued and frozen b
+ efore assessed work starts.\nPlanning target: 11:30 Europe/Dublin. This 
+ is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a5652d80-5a6e-5f71-9cc1-4b1f2985c9e3@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1-W09-PORTFOLIO · Portfolio target
+DESCRIPTION:implement gradient descent from scratch.\nWorksheet + lab art
+ ifact/investigation + reflection + assistance declaration. Complete form
+ ative quiz. Brief and rubric must be issued and frozen before assessed w
+ ork starts.\nPlanning target: 11:30 Europe/Dublin. This is not an activa
+ ted assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:277eec2a-4a0f-5acc-9590-76a14c60c3e0@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1 project · Baseline checkpoint
+DESCRIPTION:Minimal reproducible baseline and initial evidence\, with a v
+ ersioned experiment log. This is a formative planning checkpoint\, not a
+ n additional graded component.\nPlanning target: 12:30 Europe/Dublin. Th
+ is is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3bb8dd35-b631-545d-841d-cd33dfb6885a@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1-W10-PORTFOLIO · Portfolio target
+DESCRIPTION:complete exploratory data analysis of a real dataset.\nWorksh
+ eet + lab artifact/investigation + reflection + assistance declaration. 
+ Complete formative quiz. Brief and rubric must be issued and frozen befo
+ re assessed work starts.\nPlanning target: 11:30 Europe/Dublin. This is 
+ not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e6097656-df41-529d-a7b1-27bc044a0786@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1-W11-PORTFOLIO · Portfolio target
+DESCRIPTION:implement a small neural network largely from NumPy.\nWorkshe
+ et + lab artifact/investigation + reflection + assistance declaration. C
+ omplete formative quiz. Brief and rubric must be issued and frozen befor
+ e assessed work starts.\nPlanning target: 11:30 Europe/Dublin. This is n
+ ot an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e6a63ee8-2770-5590-8d08-33111ceca57b@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1-W12-PORTFOLIO · Portfolio target
+DESCRIPTION:explore tokenisation and embeddings and build a simple LLM ap
+ plication.\nWorksheet + lab artifact/investigation + reflection + assist
+ ance declaration. Complete formative quiz. Brief and rubric must be issu
+ ed and frozen before assessed work starts.\nPlanning target: 11:30 Europ
+ e/Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aeffa9cf-1148-582f-ae2e-1ad3836f433a@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1 project · Experiment and report plan
+DESCRIPTION:Experiment matrix\, remaining analyses\, limitations and repo
+ rt outline for the dedicated project block. This is a formative planning
+  checkpoint\, not an additional graded component.\nPlanning target: 12:3
+ 0 Europe/Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7cb7b1f6-80f2-5065-83f4-c6790e19737f@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1 project · Plan and baseline ready
+DESCRIPTION:Classical Intelligent System. Compare search\, reasoning\, op
+ timisation or uncertainty approaches\; 2\,500–3\,500-word report plus 
+ experiments.. Check approval\, consolidate the baseline and finalise the
+  experiment plan. Use the earlier weekly development work.Formative chec
+ kpoint.\nPlanning target: 11:30 Europe/Dublin. This is not an activated 
+ assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f4f16dd-6dce-5748-b90b-ec079a97f42e@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1 project · Experiment log ready
+DESCRIPTION:Classical Intelligent System. Compare search\, reasoning\, op
+ timisation or uncertainty approaches\; 2\,500–3\,500-word report plus 
+ experiments.. Run planned comparisons\; preserve seeds\, raw outputs\, f
+ ailures and deviations.Formative checkpoint.\nPlanning target: 11:30 Eur
+ ope/Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0b4bbb29-7778-510e-9c18-971b8efde1c5@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1 project · Complete draft ready
+DESCRIPTION:Classical Intelligent System. Compare search\, reasoning\, op
+ timisation or uncertainty approaches\; 2\,500–3\,500-word report plus 
+ experiments.. Analyse uncertainty\, test claims and complete the full re
+ port draft.Formative checkpoint.\nPlanning target: 11:30 Europe/Dublin. 
+ This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cfaaff40-304b-5c85-b625-a8125c45a5e4@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1 project · FINAL SUBMISSION
+DESCRIPTION:Classical Intelligent System. Compare search\, reasoning\, op
+ timisation or uncertainty approaches\; 2\,500–3\,500-word report plus 
+ experiments.. Audit citations\, run instructions and reproducibility\; s
+ ubmit report\, readable text rendition\, code/artifact references\, READ
+ ME and assistance declaration. Planning ID S1-PROJECT\; contributes 40% 
+ of semester after activation.\nPlanning target: 11:30 Europe/Dublin. Thi
+ s is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e06be501-ee49-584e-87dd-b115d726ee0e@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1 · Examination
+DESCRIPTION:120-minute closed-book examination\, 19:00–21:00. Coverage:
+  all twelve semester weeks\, conceptual reasoning\, a manual calculation
+ /trace\, method choice and evidence critique. 30% of semester. Exact bri
+ ef\, aid rules and frozen criterion scheme must be published before acti
+ vation. No automated proctoring.\nPlanning target: 21:00 Europe/Dublin. 
+ This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:da6c47af-b5f4-5b91-801b-fe585a33fe8b@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S1 · Technical defence
+DESCRIPTION:20-minute defence / critical review\, starting 19:00. 10% of 
+ semester\; exact contract and examiner to be arranged.\nPlanning target:
+  19:20 Europe/Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:96245157-c72c-5586-b2e1-2a362e18f8ad@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2-W01-PORTFOLIO · Portfolio target
+DESCRIPTION:formulate several real-world problems as ML problems.\nWorksh
+ eet + lab artifact/investigation + reflection + assistance declaration. 
+ Complete formative quiz. Brief and rubric must be issued and frozen befo
+ re assessed work starts.\nPlanning target: 11:30 Europe/Dublin. This is 
+ not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3db40e58-cfca-59cf-8ff5-63d1790effe1@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2-W02-PORTFOLIO · Portfolio target
+DESCRIPTION:Clean and analyse a deliberately messy dataset\; submit the c
+ omplete EDA report with the weekly portfolio.\nWorksheet + lab artifact/
+ investigation + reflection + assistance declaration. Complete formative 
+ quiz. Brief and rubric must be issued and frozen before assessed work st
+ arts.\nPlanning target: 11:30 Europe/Dublin. This is not an activated as
+ sessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d0e4dad8-89b2-5771-b856-57e28eb3f967@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2-W03-PORTFOLIO · Portfolio target
+DESCRIPTION:implement linear regression yourself before using scikit-lear
+ n.\nWorksheet + lab artifact/investigation + reflection + assistance dec
+ laration. Complete formative quiz. Brief and rubric must be issued and f
+ rozen before assessed work starts.\nPlanning target: 11:30 Europe/Dublin
+ . This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:51540a87-f26d-5939-9eb4-24b0ce00bff2@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2-W04-PORTFOLIO · Portfolio target
+DESCRIPTION:implement and evaluate a classifier.\nWorksheet + lab artifac
+ t/investigation + reflection + assistance declaration. Complete formativ
+ e quiz. Brief and rubric must be issued and frozen before assessed work 
+ starts.\nPlanning target: 11:30 Europe/Dublin. This is not an activated 
+ assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bde404be-d410-52cc-8b79-47d5d023dc30@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2-W05-PORTFOLIO · Portfolio target
+DESCRIPTION:visualise changing decision boundaries.\nWorksheet + lab arti
+ fact/investigation + reflection + assistance declaration. Complete forma
+ tive quiz. Brief and rubric must be issued and frozen before assessed wo
+ rk starts.\nPlanning target: 11:30 Europe/Dublin. This is not an activat
+ ed assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c1d3ff0-fb46-5718-affe-58d2eed23608@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2-W06-PORTFOLIO · Portfolio target
+DESCRIPTION:build and interpret tree-based models.\nWorksheet + lab artif
+ act/investigation + reflection + assistance declaration. Complete format
+ ive quiz. Brief and rubric must be issued and frozen before assessed wor
+ k starts.\nPlanning target: 11:30 Europe/Dublin. This is not an activate
+ d assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:442ed713-bbb7-5b1e-b52d-14392ea98470@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2 project · Proposal checkpoint
+DESCRIPTION:Question\, scope\, comparator\, data/compute plan\, risks and
+  intended measures. Freeze assessed project brief before substantive ass
+ essed execution. This is a formative planning checkpoint\, not an additi
+ onal graded component.\nPlanning target: 12:30 Europe/Dublin. This is no
+ t an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:179915ae-298b-5f67-ba27-61d8a268c0f6@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2-W07-PORTFOLIO · Portfolio target
+DESCRIPTION:compare multiple approaches on the same dataset.\nWorksheet +
+  lab artifact/investigation + reflection + assistance declaration. Compl
+ ete formative quiz. Brief and rubric must be issued and frozen before as
+ sessed work starts.\nPlanning target: 11:30 Europe/Dublin. This is not a
+ n activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7e73fb98-e563-514f-996f-98d331a8adef@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2-W08-PORTFOLIO · Portfolio target
+DESCRIPTION:construct a situation where the model with the highest accura
+ cy is demonstrably the wrong model.\nWorksheet + lab artifact/investigat
+ ion + reflection + assistance declaration. Complete formative quiz. Brie
+ f and rubric must be issued and frozen before assessed work starts.\nPla
+ nning target: 11:30 Europe/Dublin. This is not an activated assessment c
+ ontract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1ac91fbe-a1b5-53e0-8759-a2eeb1dccf6a@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2-W09-PORTFOLIO · Portfolio target
+DESCRIPTION:deliberately create a misleading ML experiment and then diagn
+ ose it.\nWorksheet + lab artifact/investigation + reflection + assistanc
+ e declaration. Complete formative quiz. Brief and rubric must be issued 
+ and frozen before assessed work starts.\nPlanning target: 11:30 Europe/D
+ ublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec4eefaa-bf96-5a2b-87c6-d6ca1f34b884@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2 project · Baseline checkpoint
+DESCRIPTION:Minimal reproducible baseline and initial evidence\, with a v
+ ersioned experiment log. This is a formative planning checkpoint\, not a
+ n additional graded component.\nPlanning target: 12:30 Europe/Dublin. Th
+ is is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:29674fda-424d-5e85-bed0-f2146be4a973@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2-W10-PORTFOLIO · Portfolio target
+DESCRIPTION:discover structure in an unlabeled dataset.\nWorksheet + lab 
+ artifact/investigation + reflection + assistance declaration. Complete f
+ ormative quiz. Brief and rubric must be issued and frozen before assesse
+ d work starts.\nPlanning target: 11:30 Europe/Dublin. This is not an act
+ ivated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a766c1c5-f998-5a27-872f-a6c61973e3cc@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2-W11-PORTFOLIO · Portfolio target
+DESCRIPTION:PCA visualisation + anomaly-detection experiment.\nWorksheet 
+ + lab artifact/investigation + reflection + assistance declaration. Comp
+ lete formative quiz. Brief and rubric must be issued and frozen before a
+ ssessed work starts.\nPlanning target: 11:30 Europe/Dublin. This is not 
+ an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:51082bc3-b3de-5b7c-81b6-a0e658645f2e@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2-W12-PORTFOLIO · Portfolio target
+DESCRIPTION:construct a decision-support system where different mistakes 
+ have different consequences.\nWorksheet + lab artifact/investigation + r
+ eflection + assistance declaration. Complete formative quiz. Brief and r
+ ubric must be issued and frozen before assessed work starts.\nPlanning t
+ arget: 11:30 Europe/Dublin. This is not an activated assessment contract
+ .
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3bcd8ff5-a687-5513-bcc9-8785f25b6019@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2 project · Experiment and report plan
+DESCRIPTION:Experiment matrix\, remaining analyses\, limitations and repo
+ rt outline for the dedicated project block. This is a formative planning
+  checkpoint\, not an additional graded component.\nPlanning target: 12:3
+ 0 Europe/Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:67d39ac3-35b6-51af-b3a7-88a6c044fc10@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2 project · Plan and baseline ready
+DESCRIPTION:End-to-End ML Investigation. Full data-to-decision investigat
+ ion\; 3\,500–4\,500-word report plus reproducible artifacts.. Check ap
+ proval\, consolidate the baseline and finalise the experiment plan. Use 
+ the earlier weekly development work.Formative checkpoint.\nPlanning targ
+ et: 11:30 Europe/Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:295cabf1-8400-5046-a01d-59567fd8dfde@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2 project · Experiment log ready
+DESCRIPTION:End-to-End ML Investigation. Full data-to-decision investigat
+ ion\; 3\,500–4\,500-word report plus reproducible artifacts.. Run plan
+ ned comparisons\; preserve seeds\, raw outputs\, failures and deviations
+ .Formative checkpoint.\nPlanning target: 11:30 Europe/Dublin. This is no
+ t an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:57b0494a-292d-54dc-b8b4-eb36a0f7ed36@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2 project · Complete draft ready
+DESCRIPTION:End-to-End ML Investigation. Full data-to-decision investigat
+ ion\; 3\,500–4\,500-word report plus reproducible artifacts.. Analyse 
+ uncertainty\, test claims and complete the full report draft.Formative c
+ heckpoint.\nPlanning target: 11:30 Europe/Dublin. This is not an activat
+ ed assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a1b4b334-286e-5500-9ee8-5bcba6b17fae@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2 project · FINAL SUBMISSION
+DESCRIPTION:End-to-End ML Investigation. Full data-to-decision investigat
+ ion\; 3\,500–4\,500-word report plus reproducible artifacts.. Audit ci
+ tations\, run instructions and reproducibility\; submit report\, readabl
+ e text rendition\, code/artifact references\, README and assistance decl
+ aration. Planning ID S2-PROJECT\; contributes 40% of semester after acti
+ vation.\nPlanning target: 11:30 Europe/Dublin. This is not an activated 
+ assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:652fc2bb-4dac-59a3-b830-32bbd8a8ad7a@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2 · Examination
+DESCRIPTION:120-minute closed-book examination\, 19:00–21:00. Coverage:
+  all twelve semester weeks\, conceptual reasoning\, a manual calculation
+ /trace\, method choice and evidence critique. 30% of semester. Exact bri
+ ef\, aid rules and frozen criterion scheme must be published before acti
+ vation. No automated proctoring.\nPlanning target: 21:00 Europe/Dublin. 
+ This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3b93df98-4270-5116-a7fb-12d423af7252@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S2 · Technical defence
+DESCRIPTION:20-minute defence / critical review\, starting 19:00. 10% of 
+ semester\; exact contract and examiner to be arranged.\nPlanning target:
+  19:20 Europe/Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dcc07e0a-4c19-51db-b45e-8a4151edc0fb@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3-W01-PORTFOLIO · Portfolio target
+DESCRIPTION:architecture an end-to-end AI product.\nWorksheet + lab artif
+ act/investigation + reflection + assistance declaration. Complete format
+ ive quiz. Brief and rubric must be issued and frozen before assessed wor
+ k starts.\nPlanning target: 11:30 Europe/Dublin. This is not an activate
+ d assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:efb8ad7e-5583-5cbc-a008-923ad18859ee@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3-W02-PORTFOLIO · Portfolio target
+DESCRIPTION:convert an experimental model into a reproducible pipeline.\n
+ Worksheet + lab artifact/investigation + reflection + assistance declara
+ tion. Complete formative quiz. Brief and rubric must be issued and froze
+ n before assessed work starts.\nPlanning target: 11:30 Europe/Dublin. Th
+ is is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5649ad25-6d71-501e-981e-5d2e0367a50e@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3-W03-PORTFOLIO · Portfolio target
+DESCRIPTION:deploy a model as a service.\nWorksheet + lab artifact/invest
+ igation + reflection + assistance declaration. Complete formative quiz. 
+ Brief and rubric must be issued and frozen before assessed work starts.\
+ nPlanning target: 11:30 Europe/Dublin. This is not an activated assessme
+ nt contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bca6f4f2-3ad0-5fe3-bd18-91253ebd4910@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3-W04-PORTFOLIO · Portfolio target
+DESCRIPTION:simulate drift and detect degradation.\nWorksheet + lab artif
+ act/investigation + reflection + assistance declaration. Complete format
+ ive quiz. Brief and rubric must be issued and frozen before assessed wor
+ k starts.\nPlanning target: 11:30 Europe/Dublin. This is not an activate
+ d assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f0dfb8c-f111-5e91-a499-2a30dcba0de6@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3-W05-PORTFOLIO · Portfolio target
+DESCRIPTION:explain predictions from several model families.\nWorksheet +
+  lab artifact/investigation + reflection + assistance declaration. Compl
+ ete formative quiz. Brief and rubric must be issued and frozen before as
+ sessed work starts.\nPlanning target: 11:30 Europe/Dublin. This is not a
+ n activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:955dfb70-c36a-5693-9c73-4c1396dc46cd@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3-W06-PORTFOLIO · Portfolio target
+DESCRIPTION:perform a fairness audit on a dataset/model.\nWorksheet + lab
+  artifact/investigation + reflection + assistance declaration. Complete 
+ formative quiz. Brief and rubric must be issued and frozen before assess
+ ed work starts.\nPlanning target: 11:30 Europe/Dublin. This is not an ac
+ tivated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e3574b1e-7958-52a6-b26b-ab32fcc7e279@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3 project · Proposal checkpoint
+DESCRIPTION:Question\, scope\, comparator\, data/compute plan\, risks and
+  intended measures. Freeze assessed project brief before substantive ass
+ essed execution. This is a formative planning checkpoint\, not an additi
+ onal graded component.\nPlanning target: 12:30 Europe/Dublin. This is no
+ t an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:065e887c-61f2-5292-adc9-c9c940b5cf36@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3-W07-PORTFOLIO · Portfolio target
+DESCRIPTION:Produce a dataset/model documentation package with data prove
+ nance and lineage.\nWorksheet + lab artifact/investigation + reflection 
+ + assistance declaration. Complete formative quiz. Brief and rubric must
+  be issued and frozen before assessed work starts.\nPlanning target: 11:
+ 30 Europe/Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a03f5cc4-c0ce-53fa-b7a3-bdd61cdb7671@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3-W08-PORTFOLIO · Portfolio target
+DESCRIPTION:Classify and assess hypothetical systems in a governance case
+  study. Refresh official sources at teaching time\; case brief remains t
+ o be issued.\nWorksheet + lab artifact/investigation + reflection + assi
+ stance declaration. Complete formative quiz. Brief and rubric must be is
+ sued and frozen before assessed work starts.\nPlanning target: 11:30 Eur
+ ope/Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b8f0b4a8-8371-5631-b09d-ab59cfdb1059@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3-W09-PORTFOLIO · Portfolio target
+DESCRIPTION:implement an agent framework.\nWorksheet + lab artifact/inves
+ tigation + reflection + assistance declaration. Complete formative quiz.
+  Brief and rubric must be issued and frozen before assessed work starts.
+ \nPlanning target: 11:30 Europe/Dublin. This is not an activated assessm
+ ent contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:634bc066-82ff-5c80-a283-3541a6c45b91@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3 project · Baseline checkpoint
+DESCRIPTION:Minimal reproducible baseline and initial evidence\, with a v
+ ersioned experiment log. This is a formative planning checkpoint\, not a
+ n additional graded component.\nPlanning target: 12:30 Europe/Dublin. Th
+ is is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7e68dc70-ac11-5945-8041-7485dbe4743b@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3-W10-PORTFOLIO · Portfolio target
+DESCRIPTION:construct a tool-using agent.\nWorksheet + lab artifact/inves
+ tigation + reflection + assistance declaration. Complete formative quiz.
+  Brief and rubric must be issued and frozen before assessed work starts.
+ \nPlanning target: 11:30 Europe/Dublin. This is not an activated assessm
+ ent contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10486dd0-875e-595c-bd56-8ad1a8c68390@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3-W11-PORTFOLIO · Portfolio target
+DESCRIPTION:construct a multi-agent workflow.\nWorksheet + lab artifact/i
+ nvestigation + reflection + assistance declaration. Complete formative q
+ uiz. Brief and rubric must be issued and frozen before assessed work sta
+ rts.\nPlanning target: 11:30 Europe/Dublin. This is not an activated ass
+ essment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:64b7131f-432d-5a29-9b8b-f46b2498742d@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3-W12-PORTFOLIO · Portfolio target
+DESCRIPTION:design an evaluation framework for your agent/system.\nWorksh
+ eet + lab artifact/investigation + reflection + assistance declaration. 
+ Complete formative quiz. Brief and rubric must be issued and frozen befo
+ re assessed work starts.\nPlanning target: 11:30 Europe/Dublin. This is 
+ not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d2ba3a2a-20cd-5402-b633-eefc21fd407e@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3 project · Experiment and report plan
+DESCRIPTION:Experiment matrix\, remaining analyses\, limitations and repo
+ rt outline for the dedicated project block. This is a formative planning
+  checkpoint\, not an additional graded component.\nPlanning target: 12:3
+ 0 Europe/Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d2836212-76c7-5d40-957a-1269416ca918@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3 project · Plan and baseline ready
+DESCRIPTION:Production AI System. Production system with explanation\, mo
+ nitoring\, governance\, architecture and evaluation\; report target 3\,5
+ 00–4\,500 words is local default.. Check approval\, consolidate the ba
+ seline and finalise the experiment plan. Use the earlier weekly developm
+ ent work.Formative checkpoint.\nPlanning target: 11:30 Europe/Dublin. Th
+ is is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e361cba3-60e8-593e-a3fe-534efd30e73d@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3 project · Experiment log ready
+DESCRIPTION:Production AI System. Production system with explanation\, mo
+ nitoring\, governance\, architecture and evaluation\; report target 3\,5
+ 00–4\,500 words is local default.. Run planned comparisons\; preserve 
+ seeds\, raw outputs\, failures and deviations.Formative checkpoint.\nPla
+ nning target: 11:30 Europe/Dublin. This is not an activated assessment c
+ ontract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:13acfeb5-d323-50a2-96e3-bc90dae3faa4@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3 project · Complete draft ready
+DESCRIPTION:Production AI System. Production system with explanation\, mo
+ nitoring\, governance\, architecture and evaluation\; report target 3\,5
+ 00–4\,500 words is local default.. Analyse uncertainty\, test claims a
+ nd complete the full report draft.Formative checkpoint.\nPlanning target
+ : 11:30 Europe/Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280108
+DTEND;VALUE=DATE:20280109
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75356b22-fe88-5bb5-b836-a289dc1cddaf@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3 project · FINAL SUBMISSION
+DESCRIPTION:Production AI System. Production system with explanation\, mo
+ nitoring\, governance\, architecture and evaluation\; report target 3\,5
+ 00–4\,500 words is local default.. Audit citations\, run instructions 
+ and reproducibility\; submit report\, readable text rendition\, code/art
+ ifact references\, README and assistance declaration. Planning ID S3-PRO
+ JECT\; contributes 40% of semester after activation.\nPlanning target: 1
+ 1:30 Europe/Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280115
+DTEND;VALUE=DATE:20280116
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d591e035-00ab-51f3-b203-4ec45bbc9cfd@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3 · Examination
+DESCRIPTION:120-minute closed-book examination\, 19:00–21:00. Coverage:
+  all twelve semester weeks\, conceptual reasoning\, a manual calculation
+ /trace\, method choice and evidence critique. 30% of semester. Exact bri
+ ef\, aid rules and frozen criterion scheme must be published before acti
+ vation. No automated proctoring.\nPlanning target: 21:00 Europe/Dublin. 
+ This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280118
+DTEND;VALUE=DATE:20280119
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6c48f330-520d-5c8e-8084-e18352f4cbf9@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S3 · Technical defence
+DESCRIPTION:20-minute defence / critical review\, starting 19:00. 10% of 
+ semester\; exact contract and examiner to be arranged.\nPlanning target:
+  19:20 Europe/Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280120
+DTEND;VALUE=DATE:20280121
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3af4e100-152c-50d6-9f6a-16eeadffcd04@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4-W01-PORTFOLIO · Portfolio target
+DESCRIPTION:Train a deep network in PyTorch and investigate training beha
+ viour.\nWorksheet + lab artifact/investigation + reflection + assistance
+  declaration. Complete formative quiz. Brief and rubric must be issued a
+ nd frozen before assessed work starts.\nPlanning target: 11:30 Europe/Du
+ blin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280205
+DTEND;VALUE=DATE:20280206
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d13f2361-40fb-57bb-a040-3df59bb7b715@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4-W02-PORTFOLIO · Portfolio target
+DESCRIPTION:image-classification system.\nWorksheet + lab artifact/invest
+ igation + reflection + assistance declaration. Complete formative quiz. 
+ Brief and rubric must be issued and frozen before assessed work starts.\
+ nPlanning target: 11:30 Europe/Dublin. This is not an activated assessme
+ nt contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280212
+DTEND;VALUE=DATE:20280213
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:85c7f887-b8e9-5686-9480-ee01c761e387@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4-W03-PORTFOLIO · Portfolio target
+DESCRIPTION:text classification.\nWorksheet + lab artifact/investigation 
+ + reflection + assistance declaration. Complete formative quiz. Brief an
+ d rubric must be issued and frozen before assessed work starts.\nPlannin
+ g target: 11:30 Europe/Dublin. This is not an activated assessment contr
+ act.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280219
+DTEND;VALUE=DATE:20280220
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e2bec53-7f60-584c-93e5-c87e4fb01bcf@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4-W04-PORTFOLIO · Portfolio target
+DESCRIPTION:implement attention yourself.\nWorksheet + lab artifact/inves
+ tigation + reflection + assistance declaration. Complete formative quiz.
+  Brief and rubric must be issued and frozen before assessed work starts.
+ \nPlanning target: 11:30 Europe/Dublin. This is not an activated assessm
+ ent contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:98d3453f-137c-5fe2-a190-a9a797dda2ed@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4-W05-PORTFOLIO · Portfolio target
+DESCRIPTION:systematic experiments with model behaviour.\nWorksheet + lab
+  artifact/investigation + reflection + assistance declaration. Complete 
+ formative quiz. Brief and rubric must be issued and frozen before assess
+ ed work starts.\nPlanning target: 11:30 Europe/Dublin. This is not an ac
+ tivated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280304
+DTEND;VALUE=DATE:20280305
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:13bfa848-3651-5dcc-8eee-a89ee64626e1@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4-W06-PORTFOLIO · Portfolio target
+DESCRIPTION:build RAG while exposing the individual components rather tha
+ n hiding everything behind a framework.\nWorksheet + lab artifact/invest
+ igation + reflection + assistance declaration. Complete formative quiz. 
+ Brief and rubric must be issued and frozen before assessed work starts.\
+ nPlanning target: 11:30 Europe/Dublin. This is not an activated assessme
+ nt contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280311
+DTEND;VALUE=DATE:20280312
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d3b1d6ff-027c-5eb5-8cdf-c5b6e2a602df@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4 project · Proposal checkpoint
+DESCRIPTION:Question\, scope\, comparator\, data/compute plan\, risks and
+  intended measures. Freeze assessed project brief before substantive ass
+ essed execution. This is a formative planning checkpoint\, not an additi
+ onal graded component.\nPlanning target: 12:30 Europe/Dublin. This is no
+ t an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280311
+DTEND;VALUE=DATE:20280312
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08f55da0-c561-5413-9803-b8f02299da0d@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4-W07-PORTFOLIO · Portfolio target
+DESCRIPTION:fine-tune or adapt a small model and compare it against the b
+ aseline.\nWorksheet + lab artifact/investigation + reflection + assistan
+ ce declaration. Complete formative quiz. Brief and rubric must be issued
+  and frozen before assessed work starts.\nPlanning target: 11:30 Europe/
+ Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280325
+DTEND;VALUE=DATE:20280326
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba3f0f58-49a4-5a7f-8876-ed4471089440@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4-W08-PORTFOLIO · Portfolio target
+DESCRIPTION:Solve small MDPs manually and implement a simple RL environme
+ nt.\nWorksheet + lab artifact/investigation + reflection + assistance de
+ claration. Complete formative quiz. Brief and rubric must be issued and 
+ frozen before assessed work starts.\nPlanning target: 11:30 Europe/Dubli
+ n. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280401
+DTEND;VALUE=DATE:20280402
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:96eb9450-adb3-5835-be30-a30b0f9014a3@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4-W09-PORTFOLIO · Portfolio target
+DESCRIPTION:train an agent to learn a policy.\nWorksheet + lab artifact/i
+ nvestigation + reflection + assistance declaration. Complete formative q
+ uiz. Brief and rubric must be issued and frozen before assessed work sta
+ rts.\nPlanning target: 11:30 Europe/Dublin. This is not an activated ass
+ essment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280408
+DTEND;VALUE=DATE:20280409
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cc842682-02ef-5c72-8c6b-ee4ba0b68d35@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4 project · Baseline checkpoint
+DESCRIPTION:Minimal reproducible baseline and initial evidence\, with a v
+ ersioned experiment log. This is a formative planning checkpoint\, not a
+ n additional graded component.\nPlanning target: 12:30 Europe/Dublin. Th
+ is is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280408
+DTEND;VALUE=DATE:20280409
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dcf5ada4-af95-5520-a557-daa1f2a40769@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4-W10-PORTFOLIO · Portfolio target
+DESCRIPTION:Compare an emerging or multimodal architecture through a prac
+ tical investigation and evidence critique. Exact current case and brief 
+ are to be issued at teaching time.\nWorksheet + lab artifact/investigati
+ on + reflection + assistance declaration. Complete formative quiz. Brief
+  and rubric must be issued and frozen before assessed work starts.\nPlan
+ ning target: 11:30 Europe/Dublin. This is not an activated assessment co
+ ntract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280415
+DTEND;VALUE=DATE:20280416
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b1e59347-a555-58a7-8937-98af8cccd741@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4-W11-PORTFOLIO · Portfolio target
+DESCRIPTION:benchmark multiple models/configurations for quality\, latenc
+ y and computational requirements.\nWorksheet + lab artifact/investigatio
+ n + reflection + assistance declaration. Complete formative quiz. Brief 
+ and rubric must be issued and frozen before assessed work starts.\nPlann
+ ing target: 11:30 Europe/Dublin. This is not an activated assessment con
+ tract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280429
+DTEND;VALUE=DATE:20280430
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:38691cd4-1860-5a8d-9429-582b8786c714@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4-W12-PORTFOLIO · Portfolio target
+DESCRIPTION:Dissect an AI research paper\, reproduce one claim and assess
+  threats to validity.\nWorksheet + lab artifact/investigation + reflecti
+ on + assistance declaration. Complete formative quiz. Brief and rubric m
+ ust be issued and frozen before assessed work starts.\nPlanning target: 
+ 11:30 Europe/Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280506
+DTEND;VALUE=DATE:20280507
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:74855bea-d688-545a-b1c1-b2ae6ae5cf6b@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4 project · Experiment and report plan
+DESCRIPTION:Experiment matrix\, remaining analyses\, limitations and repo
+ rt outline for the dedicated project block. This is a formative planning
+  checkpoint\, not an additional graded component.\nPlanning target: 12:3
+ 0 Europe/Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280506
+DTEND;VALUE=DATE:20280507
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:989ef3f6-9dc8-5729-9d9e-f8556bf6ad12@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4 project · Plan and baseline ready
+DESCRIPTION:Controlled Modern-AI Investigation. Modern-AI controlled stud
+ y with baseline\, ablation and resource/quality analysis\; 3\,500–4\,5
+ 00 words. Local default\, distinct from practicum.. Check approval\, con
+ solidate the baseline and finalise the experiment plan. Use the earlier 
+ weekly development work.Formative checkpoint.\nPlanning target: 11:30 Eu
+ rope/Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280513
+DTEND;VALUE=DATE:20280514
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32c7521e-8a4e-5139-8e54-99f059724eb4@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4 project · Experiment log ready
+DESCRIPTION:Controlled Modern-AI Investigation. Modern-AI controlled stud
+ y with baseline\, ablation and resource/quality analysis\; 3\,500–4\,5
+ 00 words. Local default\, distinct from practicum.. Run planned comparis
+ ons\; preserve seeds\, raw outputs\, failures and deviations.Formative c
+ heckpoint.\nPlanning target: 11:30 Europe/Dublin. This is not an activat
+ ed assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280520
+DTEND;VALUE=DATE:20280521
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:36028908-edbb-5f81-bb2f-bb3e1df1b5ba@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4 project · Complete draft ready
+DESCRIPTION:Controlled Modern-AI Investigation. Modern-AI controlled stud
+ y with baseline\, ablation and resource/quality analysis\; 3\,500–4\,5
+ 00 words. Local default\, distinct from practicum.. Analyse uncertainty\
+ , test claims and complete the full report draft.Formative checkpoint.\n
+ Planning target: 11:30 Europe/Dublin. This is not an activated assessmen
+ t contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280527
+DTEND;VALUE=DATE:20280528
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ce7406f7-7d9e-501a-9887-9a8403e6f68d@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4 project · FINAL SUBMISSION
+DESCRIPTION:Controlled Modern-AI Investigation. Modern-AI controlled stud
+ y with baseline\, ablation and resource/quality analysis\; 3\,500–4\,5
+ 00 words. Local default\, distinct from practicum.. Audit citations\, ru
+ n instructions and reproducibility\; submit report\, readable text rendi
+ tion\, code/artifact references\, README and assistance declaration. Pla
+ nning ID S4-PROJECT\; contributes 40% of semester after activation.\nPla
+ nning target: 11:30 Europe/Dublin. This is not an activated assessment c
+ ontract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280603
+DTEND;VALUE=DATE:20280604
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7e26499e-d267-523e-9f9b-ed7411217964@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4 · Examination
+DESCRIPTION:120-minute closed-book examination\, 19:00–21:00. Coverage:
+  all twelve semester weeks\, conceptual reasoning\, a manual calculation
+ /trace\, method choice and evidence critique. 30% of semester. Exact bri
+ ef\, aid rules and frozen criterion scheme must be published before acti
+ vation. No automated proctoring.\nPlanning target: 21:00 Europe/Dublin. 
+ This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280606
+DTEND;VALUE=DATE:20280607
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75d7e820-2b31-5561-b079-e54d328c9738@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:S4 · Technical defence
+DESCRIPTION:20-minute defence / critical review\, starting 19:00. 10% of 
+ semester\; exact contract and examiner to be arranged.\nPlanning target:
+  19:20 Europe/Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280608
+DTEND;VALUE=DATE:20280609
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ee80f82d-8423-5858-bb0a-e89f1f1c9c49@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:RP-M1 · Scoping and literature
+DESCRIPTION:Search log\, literature matrix\, synthesis of disagreements a
+ nd gap. Gate: Supervisor judges question testable and distinct from mere
+ ly building an app. Planning and feasibility work only until entry appro
+ val and the M2 freeze.\nPlanning target: 12:30 Europe/Dublin. This is no
+ t an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280909
+DTEND;VALUE=DATE:20280910
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:62f4d254-7b7a-5f94-875a-47179403e9aa@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:RP-M2 · Proposal and preregistered plan
+DESCRIPTION:Hypotheses\, baselines\, splits\, metrics\, analysis plan\, r
+ esource and ethics plan. Gate: Director freezes brief and rubric before 
+ assessed research execution. Planning and feasibility work only until en
+ try approval and the M2 freeze.\nPlanning target: 12:30 Europe/Dublin. T
+ his is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20280923
+DTEND;VALUE=DATE:20280924
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12930a2c-eb43-50d2-8392-4ab837d5c2a7@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:RP-M3 · Pilot and feasibility
+DESCRIPTION:Minimal reproducible baseline and pilot uncertainty. Gate: Am
+ endments logged before confirmatory experiments\; no retrospective hypot
+ heses. Follow the frozen methods\; log amendments and preserve all resul
+ ts.\nPlanning target: 12:30 Europe/Dublin. This is not an activated asse
+ ssment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20281007
+DTEND;VALUE=DATE:20281008
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e573ffdb-7e8c-50a6-ba8d-ead429e79a20@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:RP-M4 · Experiments
+DESCRIPTION:Versioned code/data\, seeds\, raw outputs\, failures and abla
+ tions. Gate: Sealed evaluation set and no selective reporting. Follow th
+ e frozen methods\; log amendments and preserve all results.\nPlanning ta
+ rget: 12:30 Europe/Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20281104
+DTEND;VALUE=DATE:20281105
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:206f4f11-1e39-53d4-8791-2218c2b8b58c@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:RP-M5 · Analysis and report
+DESCRIPTION:8\,000–12\,000 word paper excluding references/appendices\;
+  repository\; experiment suite. Gate: Claim-to-evidence audit and reprod
+ ucibility review. Follow the frozen methods\; log amendments and preserv
+ e all results. Report target 8\,000–12\,000 words plus repository and 
+ experiment suite.\nPlanning target: 12:30 Europe/Dublin. This is not an 
+ activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20281202
+DTEND;VALUE=DATE:20281203
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5e01ee44-25ad-5dcf-ad58-120b9ff28622@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:RP-M6 · Viva and corrections
+DESCRIPTION:Recorded question/answer transcript and correction log. Gate:
+  Independent examiner assesses frozen submission. Follow the frozen meth
+ ods\; log amendments and preserve all results.\nPlanning target: 12:30 E
+ urope/Dublin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20281216
+DTEND;VALUE=DATE:20281217
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:411eeaf4-c462-57e7-9a0d-f22a6f86bb8f@personal-ai-course
+DTSTAMP:20261006T120000Z
+SEQUENCE:0
+SUMMARY:RP · Research viva
+DESCRIPTION:Reserved 19:00–20:00\; exact duration and examiner to be co
+ nfirmed in brief. Followed by debrief.\nPlanning target: 20:00 Europe/Du
+ blin. This is not an activated assessment contract.
+CATEGORIES:Deadline
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20281207
+DTEND;VALUE=DATE:20281208
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
