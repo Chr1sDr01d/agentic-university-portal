@@ -88,5 +88,61 @@
     "week": "course",
     "title": "Reading and resource guide",
     "filename": "15-Reading and Resource Guide.md"
+  },
+  {
+    "id": "16",
+    "week": "S1-W01",
+    "kind": "coursework",
+    "title": "Week 1 Worksheet — Read",
+    "filename": "16-Week-1-Worksheet.html"
+  },
+  {
+    "id": "17",
+    "week": "S1-W01",
+    "kind": "coursework",
+    "title": "Week 1 Worksheet — Editable Markdown",
+    "filename": "17-Week-1-Worksheet.md"
+  },
+  {
+    "id": "18",
+    "week": "S1-W01",
+    "kind": "coursework",
+    "title": "Week 1 Lab Brief — Read",
+    "filename": "18-Week-1-Lab-Brief.html"
+  },
+  {
+    "id": "19",
+    "week": "S1-W01",
+    "kind": "coursework",
+    "title": "Week 1 Lab Brief — Editable Markdown",
+    "filename": "19-Week-1-Lab-Brief.md"
+  },
+  {
+    "id": "20",
+    "week": "S1-W01",
+    "kind": "coursework",
+    "title": "Week 1 Deliverable Brief — Read",
+    "filename": "20-Week-1-Deliverable-Brief.html"
+  },
+  {
+    "id": "21",
+    "week": "S1-W01",
+    "kind": "coursework",
+    "title": "Week 1 Deliverable Brief — Editable Markdown",
+    "filename": "21-Week-1-Deliverable-Brief.md"
+  },
+  {
+    "id": "22",
+    "week": "S1-W01",
+    "kind": "coursework",
+    "title": "Week 1 Marking Scheme — Read",
+    "filename": "22-Week-1-Marking-Scheme.html"
+  },
+  {
+    "id": "23",
+    "week": "S1-W01",
+    "kind": "coursework",
+    "title": "Week 1 Marking Scheme — Editable Markdown",
+    "filename": "23-Week-1-Marking-Scheme.md"
   }
 ]

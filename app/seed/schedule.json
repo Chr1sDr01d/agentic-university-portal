@@ -19,7 +19,7 @@
         "Distinguish symbolic, statistical, discriminative and generative systems"
       ],
       "maths": "sets and classification boundaries",
-      "lab": "Investigate 15 systems and argue which qualify as AI; include the canonical 1,000-word critical piece \u201cWhat should we reasonably call Artificial Intelligence?\u201d Reconcile the existing six-system pack and publish the brief before activation.",
+      "lab": "Investigate 15 systems and argue which qualify as AI; include the canonical 1,000-word critical piece \u201cWhat should we reasonably call Artificial Intelligence?\u201d Use the published Week 1 coursework briefs; formal assessment activation is separate.",
       "worksheet": "One explanation task, one manual trace/calculation or architecture analysis, and one evidence critique mapped to the two S1-W01 outcomes. Maths focus: sets and classification boundaries.",
       "syllabus": "**Theory:** definitions of AI; rationality; weak vs strong AI; symbolic vs statistical AI; discriminative vs generative AI; history of AI; AI winters; modern AI; narrow AI vs AGI; Turing Test and its limitations.\n\n**Lab:** investigate 15 systems\u2014recommendation engine, thermostat, LLM, search engine, calculator, autonomous vehicle, etc.\u2014and argue whether each qualifies as AI.\n\n**Worksheet:** distinguish intelligence, automation, algorithms, ML and AI.\n\n**Deliverable:** 1,000-word critical piece: **\"What should we reasonably call Artificial Intelligence?\"**",
       "assessment_id": "S1-W01-PORTFOLIO",
@@ -1815,7 +1815,7 @@
       "start": "19:00",
       "end": "21:00",
       "title": "S1-W01 \u00b7 Practical lab",
-      "description": "Investigate 15 systems and argue which qualify as AI; include the canonical 1,000-word critical piece \u201cWhat should we reasonably call Artificial Intelligence?\u201d Reconcile the existing six-system pack and publish the brief before activation.\nKeep reproducible notes, code/data references and evidence of what you actually ran.",
+      "description": "Investigate 15 systems and argue which qualify as AI; include the canonical 1,000-word critical piece \u201cWhat should we reasonably call Artificial Intelligence?\u201d Use the published Week 1 coursework briefs; formal assessment activation is separate.\nKeep reproducible notes, code/data references and evidence of what you actually ran.",
       "kind": "Lab",
       "term": "Semester 1"
     },
@@ -1824,7 +1824,7 @@
       "start": null,
       "end": null,
       "title": "S1-W01-PORTFOLIO \u00b7 Portfolio target",
-      "description": "Investigate 15 systems and argue which qualify as AI; include the canonical 1,000-word critical piece \u201cWhat should we reasonably call Artificial Intelligence?\u201d Reconcile the existing six-system pack and publish the brief before activation.\nWorksheet + lab artifact/investigation + reflection + assistance declaration. Complete formative quiz. Brief and rubric must be issued and frozen before assessed work starts.\nPlanning target: 11:30 Europe/Dublin. This is not an activated assessment contract.",
+      "description": "Investigate 15 systems and argue which qualify as AI; include the canonical 1,000-word critical piece \u201cWhat should we reasonably call Artificial Intelligence?\u201d Use the published Week 1 coursework briefs; formal assessment activation is separate.\nWorksheet + lab artifact/investigation + reflection + assistance declaration. Complete formative quiz. Brief and rubric must be issued and frozen before assessed work starts.\nPlanning target: 11:30 Europe/Dublin. This is not an activated assessment contract.",
       "kind": "Deadline",
       "term": "Semester 1",
       "all_day_end": "2026-10-11"

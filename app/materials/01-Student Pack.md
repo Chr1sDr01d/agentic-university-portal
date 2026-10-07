@@ -1,15 +1,36 @@
 # Semester 1 — Week 1
 ## What Is Artificial Intelligence?
 
+## University study portal
+
+Open [Agentic University — Student Portal](http://192.168.0.30:8088) on your home network for teaching materials, the timetable, reading resources, personal study checklists, notes and submission storage. First-sign-in instructions (local file; use your existing portal password) are saved locally.
+
+[Reading and resource guide](/api/materials/15) includes recommended books, videos, documentation and reference tools.
+
 ## Full-course evening study plan
 
 Your dated part-time timetable covers all four semesters, weekly labs and worksheets, project submissions, examinations and the final research practicum.
 
-- [Open the interactive course schedule](../Course%20Study%20Plan/Course%20Schedule.html)
-- [Read the complete study plan in Obsidian](../Course%20Study%20Plan/Course%20Study%20Plan.md)
-- [Calendar import — full timetable](../Course%20Study%20Plan/Full%20Timetable.ics)
+- [Open the interactive course schedule](/api/materials/11)
+- [Read the complete study plan in Obsidian](/api/materials/12)
+- [Calendar import — full timetable](/api/materials/13)
 
 Planning version 1.0, 6 October 2026. Dates are planning targets until the relevant brief is issued and activated.
+
+## Week 1 worksheet, lab and deliverable
+
+Use these separate documents for the complete Week 1 coursework. Browser editions open on your Mac and can be printed or saved as PDF; Markdown editions can be copied and completed in Obsidian.
+
+| Document | Read in your browser | Editable document |
+|---|---|---|
+| Worksheet — concepts, sets and evidence critique | [Open worksheet](/api/materials/16) | [Worksheet](/api/materials/17) |
+| Lab — investigate and classify 15 systems | [Open lab brief](/api/materials/18) | [Lab brief](/api/materials/19) |
+| Deliverable — 1,000-word critical piece and portfolio submission | [Open deliverable brief](/api/materials/20) | [Deliverable brief](/api/materials/21) |
+| Marking scheme — shared criteria and partial credit | [Open marking scheme](/api/materials/22) | [Marking scheme](/api/materials/23) |
+
+These form **one Week 1 portfolio**, not three additional assignments. Assessment ID: `S1-W01-PORTFOLIO`; curriculum 1.0.0; proposed contract v1.0; **DRAFT, not activated**. The timetable target is 10 October 2026, Europe/Dublin; the brief remains self-paced with no automatic late penalty. Publication does not record study completion or a grade.
+
+The older worksheet and six-system exercise further down this pack remain optional practice. Use the separate worksheet and fifteen-system lab above for the proposed portfolio requirements. No answer key is included.
 
 ## PowerPoint lectures and companion transcripts
 
@@ -19,9 +40,9 @@ These revised self-study editions contain fuller explanations, examples and teac
 
 | Lecture | PowerPoint | Illustrated transcript | Obsidian transcript | Suggested study time |
 |---|---|---|---|---|
-| What counts as AI? — definitions, approaches, history, model types and understanding | [18 slides](Lectures/01-What-Counts-as-AI-Self-Study.pptx) | [Read with slides](Lectures/01-What-Counts-as-AI-Self-Study-Transcript.html) | [Read Markdown](Lectures/01-What-Counts-as-AI-Self-Study-Transcript.md) | 70 minutes |
-| Agents and rationality — perception, action, objectives, uncertainty and specification | [12 slides](Lectures/02-Agents-and-Rationality-Self-Study.pptx) | [Read with slides](Lectures/02-Agents-and-Rationality-Self-Study-Transcript.html) | [Read Markdown](Lectures/02-Agents-and-Rationality-Self-Study-Transcript.md) | 50 minutes |
-| Maths foundations — sets, vectors, transpose, dot products, loss, gradients and base rates | [12 slides](Lectures/03-Maths-Foundations-Self-Study.pptx) | [Read with slides](Lectures/03-Maths-Foundations-Self-Study-Transcript.html) | [Read Markdown](Lectures/03-Maths-Foundations-Self-Study-Transcript.md) | 40 minutes |
+| What counts as AI? — definitions, approaches, history, model types and understanding | [18 slides](/api/materials/4) | [Read with slides](/api/materials/2) | [Read Markdown](/api/materials/3) | 70 minutes |
+| Agents and rationality — perception, action, objectives, uncertainty and specification | [12 slides](/api/materials/7) | [Read with slides](/api/materials/5) | [Read Markdown](/api/materials/6) | 50 minutes |
+| Maths foundations — sets, vectors, transpose, dot products, loss, gradients and base rates | [12 slides](/api/materials/10) | [Read with slides](/api/materials/8) | [Read Markdown](/api/materials/9) | 40 minutes |
 
 Study times include reading, pauses and short exercises. The two lectures occupy the two-hour theory allocation. The maths tutorial uses 40 minutes of the separate 90-minute reading/maths allocation. These are the three teaching sections in this pack, not three additional curriculum modules. The original decks remain available under their original filenames; use the self-study editions linked above.
 
@@ -29,7 +50,7 @@ The decks use editable text and tables, common fonts, embedded illustrations and
 
 **Standing instruction for future packs:** Provide an editable PowerPoint for every lecture of each module taught in the pack and every substantial foundation tutorial. Slides must contain substantive explanations and use an engaging, purposeful visual design. Pair every deck with a slide-numbered lecture script in speaker notes, illustrated offline HTML and Markdown. Explain concepts, reasoning, notation, examples and caveats so the learner can study without attending a live lecture. Include sources, respect assessment boundaries and inspect every exported slide. Follow `templates/weekly-study-pack.md` for the full requirements.
 
-**Curriculum alignment:** The official Week 1 outcomes are to defend an operational definition of AI and distinguish symbolic, statistical, discriminative and generative systems. The decks include missing syllabus topics and label the wider maths content as a foundation bridge. The existing six-system lab is shorter than the canonical 15-system investigation, and this pack does not contain the complete canonical 1,000-word critical-piece brief. The Director should reconcile these before activating assessed work. Slide delivery does not activate an assessment or record completion.
+**Curriculum alignment:** The official Week 1 outcomes are to defend an operational definition of AI and distinguish symbolic, statistical, discriminative and generative systems. The decks include missing syllabus topics and label the wider maths content as a foundation bridge. The separate coursework documents below now specify the canonical 15-system investigation and 1,000-word critical piece. They supersede the shorter lab as the proposed assessed scope. They are published drafts; the Director has not activated the assessment. Slide delivery does not activate an assessment or record completion.
 
 ---
 
@@ -698,7 +719,9 @@ Identify his argument.
 
 ---
 
-# Week 1 Worksheet
+# Earlier worksheet — optional foundation practice
+
+For the portfolio worksheet, use the separate [Week 1 Worksheet](/api/materials/17). The questions below are retained as optional practice and are not additional assessed requirements.
 
 Complete these without consulting an answer sheet.
 
@@ -805,7 +828,9 @@ Explain why an LLM hallucination is not simply the model "failing to predict the
 
 ---
 
-# Practical Lab — Build an AI taxonomy
+# Earlier six-system lab — optional warm-up
+
+For the portfolio, use the separate [15-system Lab Brief](/api/materials/19). Reuse any relevant work you have already done; this shorter table is not the complete lab submission.
 
 Choose six systems:
 
@@ -897,7 +922,7 @@ Why might an LLM give a fluent but false answer?
 
 # Week 1 checkpoint
 
-Do not move into assessed work until you can comfortably explain:
+Use this as a self-check for the lectures and optional foundation bridge. The portfolio assesses the two official Week 1 outcomes; the wider maths topics here are not additional grading requirements. Practise explaining:
 
 - AI vs ML;
 - ML vs neural networks;
