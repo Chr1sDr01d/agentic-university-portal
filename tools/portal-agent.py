@@ -43,7 +43,9 @@ def main():
  try:
   with urllib.request.urlopen(req,timeout=120) as r:raw=r.read()
  except urllib.error.HTTPError as e:raise SystemExit(f'HTTP {e.code}: '+e.read().decode())
- if a.output:Path(a.output).write_bytes(raw)
+ if a.output:
+  fd=os.open(a.output,os.O_WRONLY|os.O_CREAT|os.O_TRUNC,0o600)
+  with os.fdopen(fd,'wb') as f:f.write(raw)
  else:
   try:print(json.dumps(json.loads(raw),indent=2))
   except (ValueError,UnicodeDecodeError):p.error('Binary download requires --output')

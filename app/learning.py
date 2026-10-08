@@ -200,7 +200,7 @@ def install(app,db,lock,root,data,programme,audit):
             files=[dict(r) for r in c.execute('SELECT * FROM files WHERE submission_id=?',(sid,))]
             submission=c.execute('SELECT assistance FROM submissions WHERE id=?',(sid,)).fetchone()
             week=next((w for w in programme['weeks'] if w['weekly_assessment_id']==aid),None)
-            return jsonify(assessment_id=aid,attempt=e['attempt'],revision=row['revision'],contract={k:bundle[k] for k in e['contract']},contract_hashes=e['contract'],submission_manifest=a['manifest'],files=files,outcomes=week['learning_outcomes'] if week else e.get('outcomes',[]),assistance=submission[0] if submission else '',execution_limits='Do not execute uploads automatically. Use only this frozen packet; exclude teaching history and previous grades.')
+            return jsonify(assessment_id=aid,attempt=e['attempt'],revision=row['revision'],instructions={k:bundle[k] for k in ['agents/marker-examiner.md','ACADEMIC-POLICY.md','ASSESSMENT-POLICY.md','protocols/HANDOFF.md','skills/mark-submission/SKILL.md'] if k in bundle},contract={k:bundle[k] for k in e['contract']},contract_hashes=e['contract'],submission_manifest=a['manifest'],files=files,outcomes=week['learning_outcomes'] if week else e.get('outcomes',[]),assistance=submission[0] if submission else '',execution_limits='Do not execute uploads automatically. Use only this frozen packet; exclude teaching history and previous grades.')
     @app.get(prefix+'/assessments/<aid>/files/<fid>')
     def agent_file(aid,fid):
         role('director','marker','citation-reviewer');assigned(aid)

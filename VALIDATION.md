@@ -35,3 +35,12 @@ Both private repositories now contain the initial snapshots. Dedicated-key SSH a
 - Chrome desktop/mobile interaction checks pass: lecture completion persists across reload, quiz feedback and explanations appear, lecture feedback saves, grades panel loads, and no JavaScript errors or horizontal mobile overflow occur.
 - Server Docker image builds successfully. A separate migration rehearsal preserved every existing check, audit row and uploaded-file hash. Initial faculty curriculum exactly matches the existing portal's 48-week snapshot; initial faculty assessment/progress revisions are zero.
 - New practice questions are derived from the three published Week 1 transcripts. Lecture 1 supports S1-W01-LO1/LO2; rational-agent questions support LO1; maths questions are prerequisite practice, not additional assessed outcomes. No active assessed solutions are included. No learner mastery or academic completion is inferred.
+
+### Production verification
+
+- Both production services are healthy: student portal on LAN port 8088, agent API on loopback port 8089.
+- Six role credentials were provisioned and verified from the Mac through the SSH tunnel. Tutor access to Director-only state returns 403; no-token API access returns 401; the LAN student listener rejects API paths with 404.
+- Existing owner account and personal checkmark are preserved. Faculty import is revision 0 with no assessments or grades. The current faculty folder is `Agentic University/` (the previous `/ai-msc` suffix is stale); its curriculum and empty ledgers were reconciled before import.
+- Full and credential-free production backup copies were each restored into separate private directories. Every exported record matched, integrity checks passed, and restored copies had no active agent credentials.
+- Rollback backup on the server: `/home/legion/university-backups/upgrade-20261008T210015Z/` (source and full data). Production recovery verification: `/home/legion/university-backups/portal-v2-verification/`.
+- Manual final GitHub upload was blocked by automatic approval review pending repository privacy verification. No upload was performed by that rejected run. Existing hourly scheduling was not changed; its last observed confirmed success was 2026-10-08T21:07:01Z. Do not interpret that earlier success as confirmation of the final patch backup.
