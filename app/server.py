@@ -13,6 +13,7 @@ TASKS={'lecture':'Lecture studied','reading':'Reading / maths completed','worksh
 def create_app(data_dir=None):
     app=Flask(__name__)
     app.json.sort_keys=False
+    app.config['AGENT_API']=os.environ.get('PORTAL_AGENT_API')=='true'
     data=Path(data_dir or os.environ.get('PORTAL_DATA','/data'));data.mkdir(parents=True,exist_ok=True)
     uploads=data/'uploads';uploads.mkdir(exist_ok=True)
     lock=threading.RLock();dbpath=data/'portal.sqlite3'
@@ -41,7 +42,8 @@ def create_app(data_dir=None):
         CREATE TABLE IF NOT EXISTS audit(id INTEGER PRIMARY KEY,action TEXT,detail TEXT,created TEXT);
         CREATE TABLE IF NOT EXISTS attempts(ip TEXT,at REAL);
         INSERT OR IGNORE INTO meta VALUES('schema_version','1');''')
-        if c.execute("SELECT value FROM meta WHERE key='schema_version'").fetchone()[0]!='1':raise RuntimeError('Unsupported database version; restore a compatible application.')
+        from learning import migrate
+        migrate(c,ROOT)
     load=lambda name:json.loads((ROOT/'seed'/name).read_text())
     programme=load('programme.json');schedule=load('schedule.json');resources=load('resources.json');materials=load('materials.json')
     weeks={w['id']:w for w in programme['weeks']};resourceids={r['id'] for r in resources}
@@ -68,6 +70,7 @@ def create_app(data_dir=None):
     @app.before_request
     def guard():
         if request.path=='/health':return
+        if app.config['AGENT_API'] or request.path.startswith('/api/agent/v1/'):return
         if request.method not in ['GET','HEAD','OPTIONS']:
             origin=request.headers.get('Origin')
             if origin and origin!=request.host_url.rstrip('/'):abort(403,description='Request origin does not match this portal.')
@@ -127,7 +130,7 @@ def create_app(data_dir=None):
             c.execute("UPDATE meta SET value=? WHERE key='password_hash'",(generate_password_hash(new),));c.execute("UPDATE meta SET value=? WHERE key='generation'",(secrets.token_hex(24),));audit(c,'password_changed',{});return signin(c)
     def state():
         with db() as c:
-            return dict(checks=[dict(r) for r in c.execute('SELECT * FROM checks')],notes=[dict(r) for r in c.execute('SELECT * FROM notes')],submissions=[dict(r) for r in c.execute('SELECT * FROM submissions ORDER BY created DESC')],files=[dict(r) for r in c.execute('SELECT * FROM files')],activity=[dict(r) for r in c.execute('SELECT * FROM audit ORDER BY id DESC LIMIT 40')])
+            return dict(checks=[dict(r) for r in c.execute('SELECT * FROM checks')],notes=[dict(r) for r in c.execute('SELECT * FROM notes')],submissions=[dict(r) for r in c.execute('SELECT * FROM submissions ORDER BY created DESC')],files=[dict(r) for r in c.execute('SELECT * FROM files')],activity=[dict(r) for r in c.execute("SELECT * FROM audit WHERE action NOT IN ('faculty_decision','agent_proposal','agent_credential_issued','agent_credential_revoked','faculty_authority_imported','assistance_recorded') ORDER BY id DESC LIMIT 40")])
     @app.get('/api/state')
     def get_state():return jsonify(**state(),programme=programme,schedule=schedule,resources=resources,materials=materials,tasks=TASKS,topics=sorted(topics),server_time=now())
     def revision(b):
@@ -197,7 +200,9 @@ def create_app(data_dir=None):
         if inline:response.headers['Content-Security-Policy']="sandbox allow-scripts; default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
         return response
     @app.get('/api/export')
-    def export():return jsonify(exported=now(),format='study-record-v1',**state())
+    def export():
+        with db() as c:learning=app.extensions['learning_state'](c)
+        return jsonify(exported=now(),format='study-record-v2',**state(),**learning)
     @app.get('/api/backup')
     def backup():
         # Single Gunicorn worker + lock gives one consistent DB/file snapshot.
@@ -214,5 +219,7 @@ def create_app(data_dir=None):
                 z.writestr('manifest.json',json.dumps(manifest,indent=2))
             response=send_file(archive,as_attachment=True,download_name='university-backup-'+datetime.now(timezone.utc).strftime('%Y%m%d-%H%M%S')+'.zip')
             response.call_on_close(temp.cleanup);return response
+    from learning import install
+    install(app,db,lock,ROOT,data,programme,audit)
     app.extensions['portal_db']=db;app.extensions['portal_lock']=lock
     return app

@@ -10,3 +10,4 @@ h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:500;letter-spacing
 .syllabus p{margin:1em 0;white-space:normal}
 .syllabus strong{font-weight:700}
 .syllabus code{font-size:.9em;background:#f0ede5;padding:.1em .3em;border-radius:3px}
+.lecture-panel{margin:1.5rem 0}.lecture-card{border-top:1px solid #d7ddd8;padding:1.25rem 0}.lecture-card h4{font-size:1.15rem;margin:.5rem 0}.lecture-card .link-row{flex-wrap:wrap;margin:1rem 0}.lecture-card fieldset{margin:1rem 0;padding:1rem;border:1px solid #a5b5ab;border-radius:8px;min-width:0}.lecture-card legend{font-weight:600;max-width:100%;padding:0 .4rem}.lecture-card form label{margin:.5rem 0}.quiz-explanation{padding:.75rem 0;border-top:1px solid #d7ddd8}.lecture-card select{max-width:100%}.lecture-card details{margin:.75rem 0}

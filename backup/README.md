@@ -21,7 +21,7 @@ The hourly schedule was enabled on 6 October 2026 after successful pushes to bot
 
 ## Local files on the Mac
 
-Run `python3 backup/sync_local_work.py` from the portal source directory after editing local Student Work files. It copies a fresh snapshot to the server over SSH for the next successful backup. It covers Student Work except the portal folder itself, common credential files and dependency/cache folders. It does not back up other Obsidian vaults or the separate Agentic University faculty repository. The latter has its own existing repository and is outside these two new repositories.
+Run `python3 backup/sync_local_work.py` from the portal source directory after editing local Student Work files. It copies a fresh snapshot to the server over SSH for the next successful backup. It covers Student Work except the portal folder itself, common credential files and dependency/cache folders. It does not back up other Obsidian vaults or the separate Agentic University faculty repository. The original faculty repository remains a reference copy. From portal v2 onward, authoritative faculty state is in the portal database and is included in these study backups.
 
 This Mac sync is manual. Portal notes/submissions saved in the web app are captured by the server job automatically once enabled. Unsaved browser edits are not saved data and cannot be backed up. A file only edited on the Mac after its last sync is not yet backed up remotely.
 
@@ -42,3 +42,7 @@ This Mac sync is manual. Portal notes/submissions saved in the web app are captu
 Git history is the retention policy: earlier snapshots remain in commits. Do not squash, force-push or delete these repositories if you want that history. This is an off-device recovery copy, not immutable storage: repository deletion or compromise can remove it. A periodic additional backup to another provider or offline drive protects against that separate failure.
 
 Original submission files are stored individually; backup stops on files at or above 95 MiB, below GitHub's 100 MiB limit. The portal currently limits a submission request to 32 MiB. For future large datasets or model weights, arrange separate object storage or Git LFS before including them. See [GitHub file limits](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github) and [deploy keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys).
+
+## Version 2 records
+
+Backups also contain lecture progress, quiz attempts, lecture feedback, faculty decisions, frozen assessment packets and published material revisions. Agent credentials are excluded. Reprovision role credentials after Git recovery.

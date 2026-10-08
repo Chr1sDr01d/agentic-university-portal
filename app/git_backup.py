@@ -11,6 +11,10 @@ TABLES = {
     'audit': ['id','action','detail','created'],
 }
 
+LEGACY_TABLES=dict(TABLES)
+from learning import TABLES as LEARNING_TABLES
+TABLES.update(LEARNING_TABLES)
+
 def digest(path):
     h=hashlib.sha256()
     with path.open('rb') as f:
@@ -30,10 +34,12 @@ def export(data,target):
         with sqlite3.connect((data/'portal.sqlite3').resolve().as_uri()+'?mode=ro',uri=True) as src, sqlite3.connect(Path(tmp)/'snapshot') as snap:
             src.backup(snap)
             if snap.execute('PRAGMA integrity_check').fetchone()[0]!='ok': raise ValueError('Database integrity failed')
-            if snap.execute("SELECT value FROM meta WHERE key='schema_version'").fetchone()!=('1',): raise ValueError('Unsupported schema')
+            version=snap.execute("SELECT value FROM meta WHERE key='schema_version'").fetchone()[0]
+            if version not in ('1','2'): raise ValueError('Unsupported schema')
+            selected=TABLES if version=='2' else LEGACY_TABLES
             snap.row_factory=sqlite3.Row
-            tables={t:[dict(r) for r in snap.execute(f'SELECT {",".join(cols)} FROM {t} ORDER BY {",".join(cols)}')] for t,cols in TABLES.items()}
-    write_json(target/'records.json',{'format':'portal-git-backup-v1','schema_version':1,'tables':tables})
+            tables={t:[dict(r) for r in snap.execute(f'SELECT {",".join(cols)} FROM {t} ORDER BY {",".join(cols)}')] for t,cols in selected.items()}
+    write_json(target/'records.json',{'format':'portal-git-backup-v'+version,'schema_version':int(version),'tables':tables})
     (target/'uploads').mkdir()
     for row in tables['files']:
         fid=row['id']
@@ -58,8 +64,10 @@ def restore(source,target):
         if path.is_symlink() or digest(path)!=sha: raise ValueError('Backup checksum failed')
     if 'records.json' not in manifest['files']: raise ValueError('Missing records')
     records=json.loads((source/'records.json').read_text())
-    if records.get('format')!='portal-git-backup-v1' or records.get('schema_version')!=1 or set(records['tables'])!=set(TABLES): raise ValueError('Unsupported records')
-    for t,cols in TABLES.items():
+    version=records.get('schema_version')
+    selected=LEGACY_TABLES if version==1 else TABLES
+    if version not in (1,2) or records.get('format')!='portal-git-backup-v'+str(version) or set(records['tables'])!=set(selected): raise ValueError('Unsupported records')
+    for t,cols in selected.items():
         if any(set(r)!=set(cols) for r in records['tables'][t]): raise ValueError('Invalid record columns')
     for r in records['tables']['files']:
         if not re.fullmatch('[a-f0-9]{32}',r['id']) or manifest['files'].get('uploads/'+r['id'])!=r['sha256']: raise ValueError('Missing or corrupt submission')
@@ -72,7 +80,8 @@ def restore(source,target):
         create_app(staged)
         with sqlite3.connect(staged/'portal.sqlite3') as db:
             db.execute('PRAGMA foreign_keys=ON')
-            for t,cols in TABLES.items():
+            for t in reversed(list(selected)):db.execute(f'DELETE FROM {t}')
+            for t,cols in selected.items():
                 db.executemany(f'INSERT INTO {t} ({",".join(cols)}) VALUES ({",".join("?" for _ in cols)})',[[r[c] for c in cols] for r in records['tables'][t]])
             if db.execute('PRAGMA foreign_key_check').fetchall(): raise ValueError('Invalid submission references')
         for r in records['tables']['files']: shutil.copyfile(source/'uploads'/r['id'],staged/'uploads'/r['id'])

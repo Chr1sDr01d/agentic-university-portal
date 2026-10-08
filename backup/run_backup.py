@@ -3,7 +3,7 @@
 import argparse, datetime, fcntl, json, os, shutil, subprocess, tarfile, tempfile, urllib.error, urllib.request
 from pathlib import Path
 
-CODE_PATHS=['app','backup','tests','Brand','Dockerfile','compose.yaml','requirements.txt','README.md','VALIDATION.md','DEPLOYMENT.md','.env.example','.gitignore','.dockerignore']
+CODE_PATHS=['app','backup','tests','tools','AGENT-API.md','UPGRADE.md','Brand','Dockerfile','compose.yaml','requirements.txt','README.md','VALIDATION.md','DEPLOYMENT.md','.env.example','.gitignore','.dockerignore']
 
 def run(*args,cwd=None,**kwargs):
     return subprocess.run(args,cwd=cwd,check=True,**kwargs)

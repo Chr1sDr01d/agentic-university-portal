@@ -12,7 +12,7 @@ A single-learner portal for the approved general-AI course. It contains all 48 t
 - Upload up to ten files per submission copy with an assistance declaration. Copies are immutable and numbered; each file receives a SHA-256 checksum.
 - Download a full backup and a portable JSON study-record export.
 
-The checklists are personal study records. A stored submission is not automatically sent to a marker, marked, or entered into the formal faculty ledger. This application does not award grades, activate briefs or generate assessed answers. No AI chatbot or external model connection is enabled. Its persistent memory consists of the records, notes, history and files you save.
+The checklists are personal study records. A stored submission is not automatically sent to a marker, marked, or entered into the formal faculty ledger. Personal study records do not award grades. The separate role-scoped faculty API supports Director-controlled assessment activation and evidence-validated grades; see AGENT-API.md. It does not generate assessed answers. No AI chatbot or automatic model invocation is enabled; local agents can connect through the authenticated API over SSH. Its persistent memory consists of the records, notes, history and files you save.
 
 ## Start on your Ubuntu server
 
@@ -51,7 +51,7 @@ To update:
 3. Run `docker compose up -d --build`.
 4. Confirm login, saved notes and a previously uploaded file still work.
 
-Only schema version 1 is supported. A later schema change must ship an explicit migration and recovery procedure; the app refuses an unknown schema version rather than changing it silently.
+Schema versions 1 and 2 are supported; version 1 migrates additively to version 2. See UPGRADE.md. A later schema change must ship an explicit migration and recovery procedure; the app refuses an unknown schema version rather than changing it silently.
 
 ## Backups and recovery
 
@@ -106,3 +106,7 @@ pytest -q tests
 ```
 
 Browser and container validation results are recorded in `VALIDATION.md` after testing. The application supports modern desktop and mobile browsers; Docker uses the official multi-architecture Python base image, with deployment verified on the available host.
+
+## Lecture practice and faculty API
+
+Individual lecture cards support completion, optional five-question practice quizzes with explanations and unlimited retries, and feedback. Practice has no effect on grades. Student records display released assessment feedback. See [agent API](AGENT-API.md) and [migration/recovery](UPGRADE.md).

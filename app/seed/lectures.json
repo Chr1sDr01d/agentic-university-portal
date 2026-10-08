@@ -1,0 +1,218 @@
+[
+  {
+    "id": "S1-W01-L01",
+    "week": "S1-W01",
+    "title": "What counts as AI?",
+    "materials": [
+      "2",
+      "3",
+      "4"
+    ],
+    "quiz": [
+      {
+        "id": "q1",
+        "prompt": "What makes a definition operational?",
+        "options": [
+          "It uses an impressive technical term",
+          "It gives a criterion that can be applied to observations",
+          "Everyone must agree with it",
+          "It names a particular product"
+        ],
+        "answer": 1,
+        "explanation": "An operational definition states how to apply a criterion and what evidence would support or challenge it."
+      },
+      {
+        "id": "q2",
+        "prompt": "A planning system searches possible action sequences without learning from data. Which statement is supported?",
+        "options": [
+          "It cannot be AI",
+          "It must be a neural network",
+          "AI includes methods that do not learn from examples",
+          "It must be generative"
+        ],
+        "answer": 2,
+        "explanation": "Search and planning are AI methods; machine learning is only part of the field."
+      },
+      {
+        "id": "q3",
+        "prompt": "A system combines explicit seating constraints with estimated attendance probabilities. How is it best described?",
+        "options": [
+          "It combines symbolic and statistical components",
+          "It must be purely symbolic",
+          "It must be purely statistical",
+          "It proves human-like understanding"
+        ],
+        "answer": 0,
+        "explanation": "Explicit constraints represent symbolic knowledge; probability estimates can come from statistical modelling. The components can work together."
+      },
+      {
+        "id": "q4",
+        "prompt": "A learned model estimates a class label given an input. Which objective does this describe?",
+        "options": [
+          "Generative only",
+          "Discriminative",
+          "Conscious reasoning",
+          "A definition of AGI"
+        ],
+        "answer": 1,
+        "explanation": "A discriminative objective models labels or boundaries given inputs. The objective is separate from the model family."
+      },
+      {
+        "id": "q5",
+        "prompt": "A system succeeds on one narrow benchmark. What does that observation establish?",
+        "options": [
+          "It has consciousness",
+          "It can solve every task",
+          "Its internal processes resemble human thought",
+          "It performed well on that benchmark"
+        ],
+        "answer": 3,
+        "explanation": "A narrow performance result does not by itself establish broad transfer, human-like cognition or consciousness."
+      }
+    ]
+  },
+  {
+    "id": "S1-W01-L02",
+    "week": "S1-W01",
+    "title": "Agents and rationality",
+    "materials": [
+      "5",
+      "6",
+      "7"
+    ],
+    "quiz": [
+      {
+        "id": "q1",
+        "prompt": "What distinguishes an agent in the lecture framework?",
+        "options": [
+          "It must use a neural network",
+          "It perceives an environment and acts on it",
+          "It must look human",
+          "It must learn after every action"
+        ],
+        "answer": 1,
+        "explanation": "An agent receives percepts and selects actions; learning and human appearance are not required."
+      },
+      {
+        "id": "q2",
+        "prompt": "A rational decision leads to a poor outcome because an unlikely event occurs. Was it necessarily irrational?",
+        "options": [
+          "Yes, rationality guarantees success",
+          "Yes, outcomes are the only evidence",
+          "No, assess the choice using the information available when it was made",
+          "No, every decision is rational"
+        ],
+        "answer": 2,
+        "explanation": "Rationality concerns expected performance given available evidence and actions, not perfect hindsight or guaranteed outcomes."
+      },
+      {
+        "id": "q3",
+        "prompt": "In PEAS, what does the P describe?",
+        "options": [
+          "Performance measure",
+          "Programming language",
+          "Probability table",
+          "Percept sequence"
+        ],
+        "answer": 0,
+        "explanation": "PEAS describes the performance measure, environment, actuators and sensors."
+      },
+      {
+        "id": "q4",
+        "prompt": "A robot cannot observe what is behind a closed door. Which property is relevant?",
+        "options": [
+          "Fully observable",
+          "Necessarily deterministic",
+          "Necessarily single-agent",
+          "Partially observable"
+        ],
+        "answer": 3,
+        "explanation": "The robot lacks direct access to part of the environment state. Observability is separate from determinism and number of agents."
+      },
+      {
+        "id": "q5",
+        "prompt": "Why can a poorly chosen performance measure produce undesirable behaviour?",
+        "options": [
+          "The agent must be conscious",
+          "Optimising the stated measure can conflict with the intended goal",
+          "All performance measures are identical",
+          "Rational agents ignore measures"
+        ],
+        "answer": 1,
+        "explanation": "A system can do well on a proxy measure while missing the intended goal. Specifying the measure is part of defining the task."
+      }
+    ]
+  },
+  {
+    "id": "S1-W01-L03",
+    "week": "S1-W01",
+    "title": "Maths foundations",
+    "materials": [
+      "8",
+      "9",
+      "10"
+    ],
+    "quiz": [
+      {
+        "id": "q1",
+        "prompt": "An item belongs to A intersection B when it satisfies\u2026",
+        "options": [
+          "Neither condition",
+          "At least one condition",
+          "Both conditions",
+          "Exactly one condition"
+        ],
+        "answer": 2,
+        "explanation": "Intersection requires membership in both sets; union requires membership in at least one."
+      },
+      {
+        "id": "q2",
+        "prompt": "Why does feature order matter in a vector?",
+        "options": [
+          "Swapping coordinates can change which measurement each value represents",
+          "Vectors must contain only positive numbers",
+          "Order never matters",
+          "A vector is always a probability"
+        ],
+        "answer": 0,
+        "explanation": "Coordinates have assigned meanings. Swapping values without updating those meanings changes the representation."
+      },
+      {
+        "id": "q3",
+        "prompt": "What shape results from transposing a 3-by-1 column vector?",
+        "options": [
+          "3 by 3",
+          "1 by 3",
+          "3 by 1",
+          "1 by 1"
+        ],
+        "answer": 1,
+        "explanation": "Transpose swaps row and column indices; it changes orientation without changing the entries."
+      },
+      {
+        "id": "q4",
+        "prompt": "What information does a gradient provide?",
+        "options": [
+          "A guarantee of the global minimum",
+          "A probability of correctness",
+          "Proof that training has finished",
+          "Local rates of change with respect to parameters"
+        ],
+        "answer": 3,
+        "explanation": "The gradient describes local change. Step size and the shape of the loss surface affect optimisation."
+      },
+      {
+        "id": "q5",
+        "prompt": "For P(fraud given flagged), which group provides the denominator?",
+        "options": [
+          "All transactions",
+          "All fraudulent transactions",
+          "Flagged transactions",
+          "Unflagged transactions"
+        ],
+        "answer": 2,
+        "explanation": "The condition defines the population. Among flagged transactions, count the proportion that are actually fraudulent."
+      }
+    ]
+  }
+]

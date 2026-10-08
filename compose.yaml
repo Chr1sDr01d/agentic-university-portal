@@ -2,7 +2,7 @@ name: agentic-university
 services:
   portal:
     build: .
-    image: agentic-university-portal:1.0
+    image: agentic-university-portal:2.0
     restart: unless-stopped
     ports:
       - "${PORTAL_BIND:-127.0.0.1}:${PORTAL_PORT:-8088}:8000"
@@ -19,6 +19,26 @@ services:
     cap_drop:
       - ALL
     stop_grace_period: 30s
+  agent-api:
+    build: .
+    image: agentic-university-portal:2.0
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8089:8000"
+    environment:
+      PORTAL_DATA: /data
+      PORTAL_AGENT_API: "true"
+    volumes:
+      - portal-data:/data
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=512m
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    stop_grace_period: 30s
+
 volumes:
   portal-data:
     name: "${PORTAL_VOLUME:-agentic-university-data}"
